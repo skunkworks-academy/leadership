@@ -83,8 +83,8 @@
       "path": "assets/academy-navigation-v11.js",
       "source": "academy-www/assets/academy-navigation-v11.js",
       "upstream_sha256": "144ac5942a8043f17d32dd7ff56966fa68dc2e347b9ac01ccdb90d9174c49e01",
-      "vendored_sha256": "a371041884e81f0a91c4984d899cea7b551df6cdb3d47a9f1f3549f28eb426b5",
-      "changes": "Runtime/CSS asset roots use same-origin /assets. Leadership domain and local previews use Leadership section label. Existing nine groups, destinations and interactions unchanged. Final newline normalised."
+      "vendored_sha256": "2cf71ad446502efd1cab6beb410e7a945f019bda7236aaea0bb035c0cb3ab834",
+      "changes": "Runtime/CSS asset roots use same-origin /assets, with one fresh tagged script retry at the local unversioned asset URL. Leadership domain and local previews use Leadership section identity. aria-current uses exact normalised host/path matching while group selection keeps prefixes. Chrome observer remains active across persisted pagehide/BFCache. Existing nine groups and destinations unchanged. Final newline normalised."
     },
     {
       "path": "assets/academy-brand-theme.css",

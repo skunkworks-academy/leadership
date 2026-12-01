@@ -222,15 +222,21 @@
     var existing = document.querySelector(selector);
     if (existing) return existing;
     var primarySrc = assetUrl(PRIMARY_ROOT, file);
-    var fallbackSrc = assetUrl(CANONICAL_ROOT, file);
-    var script = document.createElement("script");
-    script.defer = true;
-    script.src = primarySrc;
-    script.referrerPolicy = "strict-origin-when-cross-origin";
-    script.setAttribute(attribute, value);
-    if (!isLocalPreview && primarySrc !== fallbackSrc) {
-      script.addEventListener("error", function () { if (script.src !== fallbackSrc) script.src = fallbackSrc; });
+    var fallbackSrc = PRIMARY_ROOT + file;
+    function createScript(src) {
+      var node = document.createElement("script");
+      node.defer = true;
+      node.src = src;
+      node.referrerPolicy = "strict-origin-when-cross-origin";
+      node.setAttribute(attribute, value);
+      return node;
     }
+    var script = createScript(primarySrc);
+    // A started script cannot be retried by changing src. Use one fresh node
+    // and the local unversioned asset; the fallback has no retry listener.
+    script.addEventListener("error", function () {
+      if (script.parentNode) script.parentNode.replaceChild(createScript(fallbackSrc), script);
+    }, { once: true });
     (document.head || document.documentElement).appendChild(script);
     return script;
   }
@@ -274,18 +280,18 @@
     return currentPath === targetPath || currentPath.indexOf(targetPath + "/") === 0;
   }
 
-  function locationMatchesUrl(url) {
+  function locationMatchesUrl(url, exact) {
     try {
       var current = new URL(window.location.href);
       var target = new URL(url);
       var currentHost = String(current.hostname).toLowerCase();
       var targetHost = String(target.hostname).toLowerCase();
-      if (isLocalPreview) currentHost = "www.skunkworksacademy.com";
+      if (isLocalPreview) currentHost = "leadership.skunkworksacademy.com";
       var apexHosts = ["skunkworksacademy.com", "www.skunkworksacademy.com"];
       if (currentHost !== targetHost && !(apexHosts.indexOf(currentHost) !== -1 && apexHosts.indexOf(targetHost) !== -1)) return false;
       var targetPath = normalisePath(target.pathname);
       var currentPath = normalisePath(current.pathname);
-      return targetPath === "/" ? currentPath === "/" : pathMatches(currentPath, targetPath);
+      return exact || targetPath === "/" ? currentPath === targetPath : pathMatches(currentPath, targetPath);
     } catch (_error) { return false; }
   }
 
@@ -365,7 +371,7 @@
         link.className = "swa-global-nav__drawer-link";
         link.href = item.url;
         link.textContent = item.label;
-        if (locationMatchesUrl(item.url)) link.setAttribute("aria-current", "page");
+        if (locationMatchesUrl(item.url, true)) link.setAttribute("aria-current", "page");
         options.appendChild(link);
       });
       section.appendChild(title);
@@ -467,7 +473,9 @@
     observer.observe(document.body, { childList: true, subtree: true });
     window.addEventListener("popstate", refreshRouteState);
     window.addEventListener("hashchange", syncBrandText);
-    window.addEventListener("pagehide", function () { observer.disconnect(); }, { once: true });
+    window.addEventListener("pagehide", function (event) {
+      if (!event.persisted) observer.disconnect();
+    });
   }
 
   if (!hydrationSafe) ensureAcademyTheme();

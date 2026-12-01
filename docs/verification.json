@@ -1,5 +1,5 @@
 {
-  "recordedAt": "2026-12-01T20:11:40.271Z",
+  "recordedAt": "2026-12-01T20:33:54.387Z",
   "scope": "local public-preview build; production not deployed",
   "browser": "Chromium 158.0.8127.0",
   "contentTests": {
@@ -9,94 +9,109 @@
   "generatedFilesVerified": 22,
   "browserChecks": [
     {
+      "name": "navigation runtime fallback, exact current page and cache lifecycle",
+      "status": "passed",
+      "milliseconds": 2894
+    },
+    {
       "name": "home 320px light (system)",
       "status": "passed",
-      "milliseconds": 812
+      "milliseconds": 628
     },
     {
       "name": "home 320px dark (system)",
       "status": "passed",
-      "milliseconds": 523
+      "milliseconds": 527
     },
     {
       "name": "home 390px light (explicit)",
       "status": "passed",
-      "milliseconds": 795
+      "milliseconds": 742
     },
     {
       "name": "home 390px dark (explicit)",
       "status": "passed",
-      "milliseconds": 879
+      "milliseconds": 856
     },
     {
       "name": "home 768px light (system)",
       "status": "passed",
-      "milliseconds": 492
+      "milliseconds": 426
     },
     {
       "name": "home 768px dark (system)",
       "status": "passed",
-      "milliseconds": 441
+      "milliseconds": 524
     },
     {
       "name": "home 1440px light (explicit)",
       "status": "passed",
-      "milliseconds": 1029
+      "milliseconds": 1008
     },
     {
       "name": "home 1440px dark (explicit)",
       "status": "passed",
-      "milliseconds": 1178
+      "milliseconds": 826
     },
     {
       "name": "theme changes follow the OS until explicitly overridden",
       "status": "passed",
-      "milliseconds": 594
+      "milliseconds": 586
     },
     {
       "name": "skip link is clipped until keyboard focus and reaches the main content",
       "status": "passed",
-      "milliseconds": 313
+      "milliseconds": 279
     },
     {
       "name": "nine static Explore disclosures work with the keyboard",
       "status": "passed",
-      "milliseconds": 2207
+      "milliseconds": 2246
     },
     {
       "name": "shared modal drawer scrolls, closes with Escape and returns focus",
       "status": "passed",
-      "milliseconds": 567
+      "milliseconds": 533
+    },
+    {
+      "name": "navigation retains the Leadership host scope and survives a persisted pagehide",
+      "status": "passed",
+      "milliseconds": 238
     },
     {
       "name": "programme search, focus-area filtering, empty state and reset",
       "status": "passed",
-      "milliseconds": 614
+      "milliseconds": 535
     },
     {
       "name": "programme and nested module routes open directly with working lesson navigation",
       "status": "passed",
-      "milliseconds": 3475
+      "milliseconds": 3326
     },
     {
       "name": "formative practice handles no answer, reconsideration and strongest response",
       "status": "passed",
-      "milliseconds": 999
+      "milliseconds": 830
     },
     {
       "name": "enquiry validation, safe prefill and review-only draft preserve user control",
       "status": "passed",
-      "milliseconds": 1532
+      "milliseconds": 1498
     },
     {
       "name": "public learning and native disclosures remain usable without JavaScript",
       "status": "passed",
-      "milliseconds": 335
+      "milliseconds": 498
+    },
+    {
+      "name": "print guides remain readable in explicit and system dark themes",
+      "status": "passed",
+      "milliseconds": 1573
     },
     {
       "name": "200% text resizing retains page reflow and visible focus",
       "status": "passed",
-      "milliseconds": 428
+      "milliseconds": 615
     }
   ],
   "accessibility": {
@@ -109,5 +124,13 @@
     "command": "npm audit --audit-level=high",
     "reportedVulnerabilities": 0
   },
-  "production": "not deployed"
+  "production": "not deployed",
+  "reviewRegressions": [
+    "Readable paper guides in explicit and system dark themes; interactive controls omitted",
+    "Same-origin single fallback with a fresh runtime script",
+    "Exact current-page matching with parent-group highlighting",
+    "Navigation observer retained across persisted pagehide events",
+    "Exact generated document ownership preserves manually authored HTML",
+    "Programme totals and empty-state wording follow the content catalogue"
+  ]
 }

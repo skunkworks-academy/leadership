@@ -367,8 +367,27 @@ tr:last-child :where(td,th) { border-bottom: 0; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 @media print {
-  body { padding: 0 !important; color: #111 !important; background: #fff !important; font-size: 11pt; }
+  html { color-scheme: light !important; background: #fff !important; }
+  /* Scope the paper palette below inherited screen-theme tokens. The shared
+     high-priority main, surface and link rules then consume readable colours. */
+  body[data-swa-theme-scope="isolated"] {
+    --sk-bg: #fff; --sk-surface: #fff; --sk-layer: #fff;
+    --sk-text: #111; --sk-muted: #595959; --sk-border: #767676;
+    --sk-control-border: #767676; --sk-action: #111; --sk-on-action: #fff;
+    --sk-hover: #fff; --sk-link: #111; --lead-link: #111;
+    --sk-success: #176b3a; --sk-danger: #b42318; --sk-warning: #805600;
+    --lead-hero: #fff; --lead-hero-text: #111; --lead-hero-muted: #595959;
+    padding: 0 !important; color: var(--sk-text) !important;
+    background: var(--sk-bg) !important; font-size: 11pt;
+  }
+  /* Legacy shared publisher rules set their own inverse surface palette.
+     A paper guide has one canvas regardless of those screen-only surfaces. */
+  #main-content, #main-content * {
+    color: #111 !important; background-color: #fff !important;
+    background-image: none !important; box-shadow: none !important; text-shadow: none !important;
+  }
   .swa-global-nav,.swa-global-footer,.syllabus,.skip-link,.enhanced-only,.actions,.programme-tools,.closing-cta { display: none !important; }
+  #main-content :is(.syllabus,.enhanced-only,.actions,.programme-tools,.closing-cta) { display: none !important; }
   .container { width: 100%; }
   .learning-layout { display: block; padding: 0; }
   .learning-content { max-width: none; }
@@ -379,6 +398,7 @@ tr:last-child :where(td,th) { border-bottom: 0; }
   h1,h2,h3 { break-after: avoid; color: #111 !important; }
   .table-scroll { overflow: visible; }
   table { font-size: 10pt; }
+  .capstone th:nth-child(2),.capstone td:nth-child(2) { min-width: 56px; white-space: nowrap; }
   a { color: #111 !important; }
   @page { size: A4; margin: 18mm; }
 }

@@ -5,6 +5,7 @@ import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createRequire } from 'node:module';
 import { chromium } from 'playwright';
+import { verifyNavigationRuntime } from './navigation.mjs';
 
 const root = resolve(fileURLToPath(new URL('..', import.meta.url)));
 const require = createRequire(import.meta.url);
@@ -121,6 +122,8 @@ try {
     ...(process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH ? { executablePath: process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH } : {})
   });
 
+  await check('navigation runtime fallback, exact current page and cache lifecycle', () => verifyNavigationRuntime(browser));
+
   for (const width of [320, 390, 768, 1440]) for (const theme of ['light', 'dark']) {
     const explicit = (width === 390 || width === 1440);
     await check(`home ${width}px ${theme} (${explicit ? 'explicit' : 'system'})`, async () => {
@@ -211,6 +214,31 @@ try {
       await page.keyboard.press('Escape');
       assert.equal(await dialog.isVisible(), false);
       assert.equal(await page.locator('.swa-global-nav__toggle').evaluate(node => node === document.activeElement), true);
+    });
+  });
+
+  await check('navigation retains the Leadership host scope and survives a persisted pagehide', async () => {
+    await usePage({ colorScheme: 'light' }, async page => {
+      await goto(page);
+      await page.evaluate(() => {
+        history.pushState({}, '', '/courses/leadership-child/');
+        window.dispatchEvent(new PopStateEvent('popstate'));
+      });
+      assert.equal(await page.locator('.swa-global-nav__drawer-link[aria-current="page"]').count(), 0, 'other Academy hosts are not labelled as the current page');
+      assert.equal(await page.locator('.swa-global-nav__drawer-group-summary[data-current]').count(), 0, 'an apex-only destination does not activate on the Leadership host');
+      await page.evaluate(() => {
+        history.pushState({}, '', '/courses/');
+        window.dispatchEvent(new PopStateEvent('popstate'));
+      });
+      assert.equal(await page.locator('.swa-global-nav__drawer-link[aria-current="page"]').count(), 0, 'matching paths on a different host are not the current page');
+      await page.evaluate(() => {
+        history.replaceState({}, '', '/');
+        window.dispatchEvent(new PopStateEvent('popstate'));
+        window.dispatchEvent(new PageTransitionEvent('pagehide', { persisted: true }));
+        document.querySelector('.swa-global-nav__brand-text').textContent = 'Temporary restored-page label';
+      });
+      await page.waitForFunction(() => document.querySelector('.swa-global-nav__brand-text')?.textContent === 'Leadership');
+      assert.equal(await page.locator('.swa-global-nav').count(), 1, 'restored page retains one canonical header');
     });
   });
 
@@ -359,6 +387,52 @@ try {
       assert.equal(await page.locator('#enquiry-form').isVisible(), false);
       assert.ok(await page.locator('noscript a[href="mailto:training@skunkworks.africa"]').isVisible());
     });
+  });
+
+  await check('print guides remain readable in explicit and system dark themes', async () => {
+    const programme = programmes[0];
+    const paths = ['/', `/programmes/${programme.slug}/`, `/programmes/${programme.slug}/${programme.modules[0].slug}/`];
+    for (const explicitTheme of ['dark', undefined]) {
+      await usePage({ colorScheme: explicitTheme ? 'light' : 'dark', explicitTheme }, async page => {
+        for (const path of paths) {
+          await page.emulateMedia({ media: 'screen' });
+          await goto(page, path);
+          const screenBackground = await page.locator('main').evaluate(node => getComputedStyle(node).backgroundColor);
+          assert.ok(screenBackground.match(/[\d.]+/g).slice(0, 3).every(channel => Number(channel) < 64), `${path}: start with a dark screen theme (${screenBackground})`);
+          await page.emulateMedia({ media: 'print' });
+          assert.equal(await page.locator('main .enhanced-only:visible, main .actions:visible, main .programme-tools:visible, main .closing-cta:visible').count(), 0, 'interactive web controls are omitted from paper guides');
+          const print = await page.evaluate(() => {
+            const rgb = colour => colour.match(/[\d.]+/g).map(Number);
+            const luminance = colour => rgb(colour).slice(0, 3).map(value => {
+              const channel = value / 255;
+              return channel <= .04045 ? channel / 12.92 : ((channel + .055) / 1.055) ** 2.4;
+            }).reduce((sum, channel, index) => sum + channel * [.2126, .7152, .0722][index], 0);
+            const failures = [];
+            let checked = 0;
+            for (const node of document.querySelectorAll('main h1,main h2,main h3,main h4,main p,main a,main .eyebrow,main .model-index,main strong,main th,main td')) {
+              if (!node.getClientRects().length || getComputedStyle(node).visibility !== 'visible' || !node.textContent.trim()) continue;
+              let ancestor = node, background = 'rgb(255, 255, 255)';
+              while (ancestor) {
+                const value = getComputedStyle(ancestor).backgroundColor;
+                if ((rgb(value)[3] ?? 1) > 0) { background = value; break; }
+                ancestor = ancestor.parentElement;
+              }
+              const foreground = getComputedStyle(node).color;
+              const values = [luminance(foreground), luminance(background)].sort((a, b) => b - a);
+              const contrast = (values[0] + .05) / (values[1] + .05);
+              checked++;
+              if (contrast < 4.5) failures.push({ text: node.textContent.trim().slice(0, 70), foreground, background, contrast });
+            }
+            return { checked, failures, body: getComputedStyle(document.body).backgroundColor, main: getComputedStyle(document.querySelector('main')).backgroundColor };
+          });
+          assert.equal(print.body, 'rgb(255, 255, 255)', `${path}: white print canvas`);
+          assert.equal(print.main, 'rgb(255, 255, 255)', `${path}: white main print background`);
+          assert.ok(print.checked > 15, `${path}: substantive printed content checked`);
+          assert.deepEqual(print.failures, [], `${path}: readable print text with background graphics`);
+          if (explicitTheme && path === `/programmes/${programme.slug}/`) await page.pdf({ path: resolve(output, 'programme-guide-dark-print.pdf'), format: 'A4', printBackground: true });
+        }
+      });
+    }
   });
 
   await check('200% text resizing retains page reflow and visible focus', async () => {
