@@ -1,0 +1,16 @@
+{
+  "name": "skunkworks-leadership-academy",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Original leadership learning previews and enterprise enquiries for Skunkworks Academy.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "build:check": "node scripts/build.mjs --check",
+    "test": "node --test tests/content.test.mjs",
+    "test:browser": "node tests/browser.mjs",
+    "serve": "node scripts/serve.mjs"
+  },
+  "engines": { "node": ">=22" },
+  "devDependencies": { "axe-core": "4.14.1", "playwright": "1.65.2" }
+}

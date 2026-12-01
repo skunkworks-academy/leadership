@@ -1,0 +1,301 @@
+[
+  {
+    "label": "Learn",
+    "description": "Courses, learning paths and technology training",
+    "items": [
+      {
+        "label": "All courses",
+        "url": "https://skunkworksacademy.com/courses",
+        "description": "Browse the complete Academy course catalogue"
+      },
+      {
+        "label": "Learning paths",
+        "url": "https://skunkworksacademy.com/learning-paths/",
+        "description": "Structured role and skill pathways"
+      },
+      {
+        "label": "Self-paced",
+        "url": "https://skunkworksacademy.com/self-paced/",
+        "description": "Learn on your own schedule"
+      },
+      {
+        "label": "Instructor-led",
+        "url": "https://skunkworksacademy.com/instructor-led/",
+        "description": "Scheduled live and cohort delivery"
+      },
+      {
+        "label": "Microsoft",
+        "url": "https://microsoft.skunkworksacademy.com/",
+        "description": "Microsoft learning and certification"
+      },
+      {
+        "label": "IBM",
+        "url": "https://ibm.skunkworksacademy.com/",
+        "description": "IBM enterprise learning"
+      },
+      {
+        "label": "CompTIA",
+        "url": "https://skunkworksacademy.com/comptia/",
+        "description": "CompTIA certification learning"
+      },
+      {
+        "label": "Cisco",
+        "url": "https://skunkworksacademy.com/cisco/",
+        "description": "Cisco networking and infrastructure learning"
+      },
+      {
+        "label": "Security training",
+        "url": "https://security.skunkworksacademy.com/",
+        "description": "Cybersecurity learning and resources"
+      }
+    ]
+  },
+  {
+    "label": "Teach",
+    "description": "Instructor resources, faculty and course delivery",
+    "items": [
+      {
+        "label": "Faculty",
+        "url": "https://skunkworksacademy.com/faculty/",
+        "description": "Academy faculty and instructors"
+      },
+      {
+        "label": "Instructor-led delivery",
+        "url": "https://skunkworksacademy.com/instructor-led/",
+        "description": "Delivery formats and scheduled learning"
+      },
+      {
+        "label": "Instructor handbook",
+        "url": "https://skunkworksacademy.com/forms/Skunkworks_Academy_Instructor_Handbook.html",
+        "description": "Instructor standards and operating guidance"
+      },
+      {
+        "label": "Instructor task orders",
+        "url": "https://skunkworksacademy.com/forms/Skunkworks_Academy_Instructor_Task_Order_Template.html",
+        "description": "Course delivery task-order template"
+      },
+      {
+        "label": "Teaching opportunities",
+        "url": "https://jobs.skunkworksacademy.com/",
+        "description": "Instructor, facilitator and Academy opportunities"
+      }
+    ]
+  },
+  {
+    "label": "Publish",
+    "description": "Authoring, articles, guides and learning content",
+    "items": [
+      {
+        "label": "Publishing workspace",
+        "url": "https://publish.skunkworksacademy.com/",
+        "description": "Publish Academy learning and knowledge content"
+      },
+      {
+        "label": "Articles & blog",
+        "url": "https://blog.skunkworksacademy.com/",
+        "description": "Academy articles, updates and commentary"
+      },
+      {
+        "label": "Technical guides",
+        "url": "https://skunkworksacademy.com/guides/",
+        "description": "Practical technical and learning guides"
+      },
+      {
+        "label": "Authors",
+        "url": "https://skunkworksacademy.com/authors/",
+        "description": "Academy authors and technical reviewers"
+      },
+      {
+        "label": "Documentation",
+        "url": "https://docs.skunkworksacademy.com/",
+        "description": "Academy documentation and references"
+      },
+      {
+        "label": "Slides & learning assets",
+        "url": "https://skunkworksacademy.com/slides/",
+        "description": "Reusable presentation and learning assets"
+      }
+    ]
+  },
+  {
+    "label": "Practice",
+    "description": "Labs, exercises, simulations and assessments",
+    "items": [
+      {
+        "label": "Hands-on labs",
+        "url": "https://labs.skunkworksacademy.com/",
+        "description": "Technical labs and guided practical work"
+      },
+      {
+        "label": "Activities",
+        "url": "https://skunkworksacademy.com/activities/",
+        "description": "Applied learning activities and exercises"
+      },
+      {
+        "label": "Assessments",
+        "url": "https://skunkworksacademy.com/assessments/",
+        "description": "Knowledge and capability assessments"
+      },
+      {
+        "label": "Workbooks",
+        "url": "https://skunkworksacademy.com/workbooks/",
+        "description": "Structured practice and learner workbooks"
+      },
+      {
+        "label": "Security practice",
+        "url": "https://security.skunkworksacademy.com/",
+        "description": "Cybersecurity practice environments and resources"
+      }
+    ]
+  },
+  {
+    "label": "Certify",
+    "description": "Certification preparation, exams, vouchers and credentials",
+    "items": [
+      {
+        "label": "Certification courses",
+        "url": "https://skunkworksacademy.com/courses",
+        "description": "Find certification-aligned courses"
+      },
+      {
+        "label": "CompTIA",
+        "url": "https://skunkworksacademy.com/comptia/",
+        "description": "CompTIA certification preparation and exams"
+      },
+      {
+        "label": "Digital badges",
+        "url": "https://badging.skunkworksacademy.com/",
+        "description": "Digital credentials and badge services"
+      },
+      {
+        "label": "Plans & vouchers",
+        "url": "https://skunkworksacademy.com/plans-and-purchases/",
+        "description": "Training plans, purchases and voucher options"
+      },
+      {
+        "label": "Course registration",
+        "url": "https://skunkworksacademy.com/course-registration/",
+        "description": "Register for Academy training"
+      }
+    ]
+  },
+  {
+    "label": "Work",
+    "description": "Jobs, talent opportunities and career pathways",
+    "items": [
+      {
+        "label": "Jobs",
+        "url": "https://jobs.skunkworksacademy.com/",
+        "description": "Current Academy and ecosystem opportunities"
+      },
+      {
+        "label": "Career pathways",
+        "url": "https://skunkworksacademy.com/learning-paths/",
+        "description": "Build skills against career pathways"
+      },
+      {
+        "label": "Professional profile",
+        "url": "https://skunkworksacademy.com/profile/",
+        "description": "Profile and professional development resources"
+      }
+    ]
+  },
+  {
+    "label": "Connect",
+    "description": "Learners, faculty, community, partners and events",
+    "items": [
+      {
+        "label": "Learner connections",
+        "url": "https://portal.skunkworksacademy.com/connections/",
+        "description": "Connect with learners and the Academy network"
+      },
+      {
+        "label": "Faculty",
+        "url": "https://skunkworksacademy.com/faculty/",
+        "description": "Meet Academy faculty and instructors"
+      },
+      {
+        "label": "Partners",
+        "url": "https://skunkworksacademy.com/partners/",
+        "description": "Explore Academy partners"
+      },
+      {
+        "label": "Webinars & events",
+        "url": "https://skunkworksacademy.com/webinars/",
+        "description": "Live sessions, webinars and events"
+      },
+      {
+        "label": "Contact",
+        "url": "https://skunkworksacademy.com/contact.html",
+        "description": "Contact Skunkworks Academy"
+      }
+    ]
+  },
+  {
+    "label": "Partner",
+    "description": "Enterprise training, vendors and channel programmes",
+    "items": [
+      {
+        "label": "Partner ecosystem",
+        "url": "https://skunkworksacademy.com/partners/",
+        "description": "Technology, training and channel partners"
+      },
+      {
+        "label": "Enterprise training",
+        "url": "https://skunkworksacademy.com/instructor-led/",
+        "description": "Instructor-led and enterprise delivery"
+      },
+      {
+        "label": "Learning catalogue",
+        "url": "https://skunkworksacademy.com/courses",
+        "description": "Build corporate and public-sector learning plans"
+      },
+      {
+        "label": "Plans & purchases",
+        "url": "https://skunkworksacademy.com/plans-and-purchases/",
+        "description": "Commercial training options and purchases"
+      },
+      {
+        "label": "Contact partnerships",
+        "url": "https://skunkworksacademy.com/contact.html",
+        "description": "Discuss vendor, channel or delivery partnerships"
+      }
+    ]
+  },
+  {
+    "label": "Manage",
+    "description": "Portal, enrolments, purchases, reports and administration",
+    "items": [
+      {
+        "label": "Learner portal",
+        "url": "https://portal.skunkworksacademy.com/",
+        "description": "Open your Academy account and learning portal"
+      },
+      {
+        "label": "Enrolments",
+        "url": "https://skunkworksacademy.com/course-registration/",
+        "description": "Manage course registration and enrolment"
+      },
+      {
+        "label": "Plans & purchases",
+        "url": "https://skunkworksacademy.com/plans-and-purchases/",
+        "description": "Training plans and purchases"
+      },
+      {
+        "label": "Reports",
+        "url": "https://portal.skunkworksacademy.com/reports/",
+        "description": "Learning and programme reports"
+      },
+      {
+        "label": "Forms",
+        "url": "https://skunkworksacademy.com/forms/",
+        "description": "Academy forms and administrative resources"
+      },
+      {
+        "label": "Profile",
+        "url": "https://skunkworksacademy.com/profile/",
+        "description": "Manage profile-related resources"
+      }
+    ]
+  }
+]

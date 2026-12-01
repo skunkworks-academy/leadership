@@ -1,0 +1,1422 @@
+{
+  "version": "0.1.0",
+  "reviewedOn": "2026-12-01",
+  "programmes": [
+    {
+      "id": "SWL-AI-101",
+      "slug": "ai-for-business-leaders",
+      "title": "AI for Business Leaders",
+      "category": "ai",
+      "eyebrow": "From opportunity to evidence",
+      "summary": "Choose a worthwhile use case, challenge the business case and build a controlled pilot with accountable people and measurable outcomes.",
+      "audience": "Business owners, department heads and managers who sponsor or evaluate AI adoption.",
+      "prerequisites": [
+        "Experience with an operational business process.",
+        "A document editor or notebook and a basic calculator.",
+        "No programming, paid AI account or production access required."
+      ],
+      "duration": "Estimated 2 hours 45 minutes of guided modules, plus 60-90 minutes for the capstone.",
+      "level": "Foundation",
+      "outcomes": [
+        {
+          "id": "AI-LO1",
+          "text": "Select a bounded use case after comparing viable alternatives.",
+          "module": "module-01-choose-a-valuable-problem",
+          "evidence": "Opportunity brief with baseline, alternatives and scope boundary."
+        },
+        {
+          "id": "AI-LO2",
+          "text": "Evaluate quality and calculate an assumption-led capacity estimate.",
+          "module": "module-02-test-quality-and-value",
+          "evidence": "Scorecard, formulas and a documented decision."
+        },
+        {
+          "id": "AI-LO3",
+          "text": "Design a reversible pilot with clear accountability.",
+          "module": "module-03-lead-a-controlled-pilot",
+          "evidence": "Pilot charter, support plan and stop conditions."
+        }
+      ],
+      "modules": [
+        {
+          "slug": "module-01-choose-a-valuable-problem",
+          "title": "Choose a valuable business problem",
+          "minutes": 50,
+          "objectives": [
+            "Translate a broad AI ambition into a bounded operational problem.",
+            "Compare an AI option with a process improvement and a rules-based alternative.",
+            "Separate a benefit hypothesis from evidence of business value."
+          ],
+          "prerequisite": "Bring a blank document or notebook; no AI account, customer information or production access is required.",
+          "teaching": [
+            "An effective AI proposal begins with a decision or task that a team already performs. Describe who does it, the inputs they use, where delays or errors occur, and how a better outcome would be recognised. “Use AI in sales” gives an executive little basis for a funding decision. “Help account managers prepare a first draft of an account briefing from approved public sources” defines an actor, a boundary and a deliverable that can be inspected.",
+            "Compare plausible ways to solve the problem before choosing technology. A clearer template may remove the problem; deterministic rules may suit a stable decision; generative AI may help produce a draft that needs judgement. Compare options against the same outcome and include the effort of checking results. Score value, feasibility and risk separately. A high commercial value does not cancel an unacceptable risk, and an attractive prototype does not establish reliable performance.",
+            "Use a short opportunity brief to expose assumptions. Record the baseline, proposed improvement, affected people, authorised sources, a human owner and a stop condition. Distinguish facts measured in the current workflow from estimates that the pilot must test. NIST offers voluntary risk-management guidance; this course uses it as a reference for asking structured questions, not as a certification or permission to deploy. Keep the first experiment small enough that the owner can inspect every output."
+          ],
+          "example": {
+            "title": "Fictional case: a Johannesburg distributor",
+            "context": "A fictional distributor spends 12 minutes assembling each sales briefing. Inconsistent source documents cause repeated rework. Management initially asks for an autonomous sales agent.",
+            "steps": [
+              "Define the task as preparing a draft briefing; pricing, commitments and outbound messages remain with the account manager.",
+              "Compare a standard briefing template, a rules-based document merge, and an AI-assisted draft.",
+              "Choose a synthetic sample of ten briefs and a reviewer checklist covering source accuracy, missing information and preparation time.",
+              "Reject autonomous outreach from the pilot scope because the team has not established approval and monitoring controls."
+            ],
+            "result": "The team has a testable drafting hypothesis and a credible non-AI comparison. No customer system or communication is changed."
+          },
+          "model": {
+            "title": "Opportunity screening: three decisions before a pilot",
+            "steps": [
+              {
+                "label": "Problem",
+                "detail": "Name one task, actor, baseline and observed source of friction."
+              },
+              {
+                "label": "Alternatives",
+                "detail": "Compare process, rules and AI against the same outcome."
+              },
+              {
+                "label": "Boundary",
+                "detail": "Set permitted inputs, human decisions and an explicit exclusion."
+              },
+              {
+                "label": "Experiment",
+                "detail": "Select the evidence that would justify continuing or stopping."
+              }
+            ]
+          },
+          "exercise": {
+            "title": "Build a one-page opportunity brief",
+            "scenario": "Fictional business: Ubuntu Supplies handles 40 quotation enquiries per week. Staff retype product descriptions and often ask colleagues to find approved specifications. Create a proposal without using any real customer data.",
+            "tasks": [
+              "Write the present workflow as five actions and identify one avoidable hand-off.",
+              "Define one measurable outcome and label its current value as either a supplied scenario fact or an assumption to measure.",
+              "Describe three options: process-only, rules-based and AI-assisted.",
+              "For each option, state its likely benefit, review effort and one failure mode.",
+              "Choose one experiment and specify its owner, source boundary, stop condition and the evidence needed for a decision."
+            ],
+            "evidence": [
+              "A one-page opportunity brief.",
+              "A three-option comparison.",
+              "A list of assumptions to test."
+            ],
+            "successCriteria": [
+              "The proposal identifies one task and does not authorise automatic customer communications.",
+              "The comparison includes a credible non-AI option and the cost of reviewing outputs.",
+              "The success measure has a unit, a collection method and a responsible owner."
+            ]
+          },
+          "pitfalls": [
+            "Starting with a product purchase before describing the problem.",
+            "Scoring risk and benefit into one total that hides a critical safety concern.",
+            "Using confidential client material to make a demonstration more convincing."
+          ],
+          "check": {
+            "question": "Which proposal is ready to become a bounded experiment?",
+            "options": [
+              "Buy an AI platform and ask teams to find uses for it.",
+              "Reduce briefing preparation time using approved sources, compare with a template, and require manager review.",
+              "Allow the assistant to send customer quotations because its drafts look professional."
+            ],
+            "answer": 1,
+            "feedback": "The second proposal identifies a task, a comparison and an accountable review boundary. The others commit to a solution or consequential action before collecting evidence."
+          },
+          "reflection": "Which existing process would still need improvement if AI were unavailable tomorrow?",
+          "references": [
+            {
+              "label": "NIST: AI Risk Management Framework (voluntary guidance)",
+              "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+            },
+            {
+              "label": "Microsoft Learn: Cloud Adoption Framework strategy",
+              "url": "https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/strategy/"
+            }
+          ]
+        },
+        {
+          "slug": "module-02-test-quality-and-value",
+          "title": "Test quality, cost and value",
+          "minutes": 60,
+          "objectives": [
+            "Design a small evaluation with a consistent comparison.",
+            "Calculate released capacity without presenting it as realised cash savings.",
+            "Define quality and safety thresholds before viewing pilot results."
+          ],
+          "prerequisite": "Complete the opportunity brief in module 1; use a calculator or spreadsheet with fictional values.",
+          "teaching": [
+            "A convincing demonstration is a useful starting point, but it is not a performance measurement. Build a test set that reflects the work: easy examples, incomplete inputs, ambiguous requests and cases the system should decline or escalate. Give the manual and assisted approaches equivalent tasks. Record the exact version of the input and the review method so another person can understand the comparison. Include poor outputs in the results rather than silently removing them.",
+            "Define acceptance before the test. For a briefing assistant, factual accuracy, source traceability and absence of invented commitments may be mandatory. Time saved matters only after those conditions are met. Count preparation, correction, verification and escalation time. Use the same inclusion rules for both methods. A small pilot can reveal failure modes and improve a decision; it cannot establish a universal accuracy rate or prove that an approach works for every team.",
+            "Translate time into released capacity carefully. Multiply eligible task volume by the net time difference and expected adoption, then subtract additional oversight. Released hours become a financial benefit only when an owner explains how they will produce additional output or reduce an actual cost. Keep licence, implementation, support and change effort visible. Present a conservative case alongside the optimistic case, and make a continue, revise or stop recommendation that follows from the evidence."
+          ],
+          "example": {
+            "title": "Fictional case: capacity is not cash",
+            "context": "A fictional team handles 480 eligible tasks per month. Manual work takes 10 minutes. Assisted drafting takes 5 minutes plus 1 minute of verification. Expected adoption is 75%, with 4 hours of additional monthly oversight.",
+            "steps": [
+              "Calculate the net difference per adopted task: 10 - (5 + 1) = 4 minutes.",
+              "Calculate gross released capacity: 480 × 4 ÷ 60 = 32 hours per month.",
+              "Apply adoption: 32 × 0.75 = 24 hours. Subtract oversight: 24 - 4 = 20 hours.",
+              "Record the result as estimated released capacity. Ask the manager what productive work will use those 20 hours before attaching a monetary benefit."
+            ],
+            "result": "The scenario yields 20 estimated hours per month after stated assumptions. It does not establish 20 hours of cash savings or include tool costs."
+          },
+          "model": {
+            "title": "Evidence before expansion",
+            "steps": [
+              {
+                "label": "Quality gate",
+                "detail": "Reject unsafe or unsupported outputs, regardless of speed."
+              },
+              {
+                "label": "Time comparison",
+                "detail": "Include preparation, correction and verification in both methods."
+              },
+              {
+                "label": "Capacity estimate",
+                "detail": "Apply eligible volume, adoption and additional oversight."
+              },
+              {
+                "label": "Decision",
+                "detail": "Continue, revise or stop against the criteria set before testing."
+              }
+            ]
+          },
+          "exercise": {
+            "title": "Create an evaluation scorecard",
+            "scenario": "Use the fictional 480-task case. A pilot of ten synthetic tasks produces eight acceptable drafts, one unsupported statement and one missing escalation. Treat these as exploratory observations, not a representative population estimate.",
+            "tasks": [
+              "Create a ten-row scorecard with source completeness, factual correctness, escalation, review minutes and disposition. Assign synthetic rows 1–8 to the acceptable drafts, row 9 to the unsupported statement and row 10 to the missing escalation. Mark every field not supplied by this scenario as 'not measured'; do not invent task-level review times or source checks.",
+              "State which defects must block acceptance and why; avoid a single average that hides them.",
+              "Reproduce the 20-hour capacity estimate with units and assumptions.",
+              "Recalculate the estimate at 50% adoption: 32 × 0.5 - 4 = 12 hours.",
+              "Write a recommendation that addresses the two defects and identifies the evidence needed before a larger trial."
+            ],
+            "evidence": [
+              "An evaluation scorecard.",
+              "Two capacity scenarios with formulas.",
+              "A continue, revise or stop decision with reasons."
+            ],
+            "successCriteria": [
+              "Quality failures remain visible and are not averaged away.",
+              "Both calculations include verification, adoption and oversight without double-counting.",
+              "The recommendation acknowledges the small, synthetic sample and does not claim realised savings."
+            ]
+          },
+          "pitfalls": [
+            "Using the fastest successful example as the average.",
+            "Counting drafting time as the entire assisted workflow.",
+            "Treating a pilot pass rate as a guarantee of production reliability."
+          ],
+          "check": {
+            "question": "The assisted draft takes 5 minutes and review takes 1 minute. What should be compared with the 10-minute manual baseline?",
+            "options": [
+              "5 minutes, because review would happen anyway.",
+              "6 minutes, using the same workflow boundary for both methods.",
+              "0 minutes, because the AI produced the first version."
+            ],
+            "answer": 1,
+            "feedback": "Use the full six-minute assisted workflow and a consistently defined baseline. Excluding required review inflates the claimed benefit."
+          },
+          "reflection": "What evidence would cause you to stop a pilot even if it saved substantial time?",
+          "references": [
+            {
+              "label": "NIST AI RMF Playbook: suggested actions",
+              "url": "https://airc.nist.gov/airmf-resources/playbook/"
+            },
+            {
+              "label": "Microsoft Learn: motivations, mission and objectives",
+              "url": "https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/strategy/motivations"
+            }
+          ]
+        },
+        {
+          "slug": "module-03-lead-a-controlled-pilot",
+          "title": "Lead a controlled pilot",
+          "minutes": 55,
+          "objectives": [
+            "Assign operational accountability and escalation rights.",
+            "Build a pilot plan that includes adoption, support and rollback.",
+            "Connect learning evidence to a practical expansion decision."
+          ],
+          "prerequisite": "Use the opportunity brief and evaluation scorecard from modules 1 and 2.",
+          "teaching": [
+            "A pilot changes how people work, so its owner needs more than a technical demonstration. Define who sponsors the outcome, who runs daily work, who approves the data boundary, and who can pause use. One person can fill several roles in a small organisation, but each responsibility must still be explicit. A supplier can help deliver a solution; it does not automatically own the organisation’s customer decisions, data obligations or service quality.",
+            "Prepare participants for the actual task. Demonstrate a good output and an unsafe one, practise checking sources, and give staff a simple escalation route. Ask where the new workflow adds effort or makes them less confident. Feedback from people performing the work is evidence about the design, not resistance to dismiss. Keep a manual route available during the trial and state when it must be used. A launch message cannot substitute for accessible practice and support.",
+            "Set a review rhythm before starting. Examine quality defects, work completed, support demand and time measurements together. Compare observations with the starting assumptions and record changes to scope. An expansion decision should name unresolved risks, the conditions for proceeding and who accepts responsibility. This module prepares a pilot charter only: the public learning site does not connect to production tools, issue access permissions or approve a real rollout."
+          ],
+          "example": {
+            "title": "Fictional case: a service-manager briefing pilot",
+            "context": "A fictional service organisation wants six managers to trial an AI-assisted weekly briefing using synthetic operational summaries.",
+            "steps": [
+              "The operations head sponsors the measurable outcome; a service manager owns the workflow and the technology lead checks the approved environment.",
+              "Participants practise spotting a fabricated incident number and an unsupported recommendation before the trial.",
+              "Any suspected sensitive-data exposure or unreviewed external communication pauses the trial and is escalated through the organisation’s process.",
+              "The pilot review examines quality, review time and participant feedback before deciding whether another cohort should participate."
+            ],
+            "result": "The charter provides decision rights, a reversible workflow and evidence for a review. It does not assume adoption or approve deployment."
+          },
+          "model": {
+            "title": "Pilot control loop",
+            "steps": [
+              {
+                "label": "Prepare",
+                "detail": "Confirm owner, permitted inputs, baseline and user practice."
+              },
+              {
+                "label": "Observe",
+                "detail": "Record output quality, effort, exceptions and participant feedback."
+              },
+              {
+                "label": "Review",
+                "detail": "Compare results with acceptance and stop conditions."
+              },
+              {
+                "label": "Adapt",
+                "detail": "Revise the workflow, expand within authority, or return to manual work."
+              }
+            ]
+          },
+          "exercise": {
+            "title": "Draft a pilot charter",
+            "scenario": "Plan a fictional four-week pilot for six managers. The proposed schedule is a learning exercise, not an Academy delivery commitment.",
+            "tasks": [
+              "Define the outcome, scope exclusions and participants by role rather than personal name.",
+              "Assign a sponsor, workflow owner, technical owner and escalation contact role.",
+              "Specify a practice session containing both a useful draft and a misleading draft.",
+              "Define three stop conditions and a manual fallback for each.",
+              "Create a weekly evidence review and a final decision record with continue, revise and stop options."
+            ],
+            "evidence": [
+              "A pilot charter with role assignments.",
+              "An adoption and support plan.",
+              "A final review template with acceptance and stop conditions."
+            ],
+            "successCriteria": [
+              "Decision rights are unambiguous and a named role can pause use.",
+              "The plan includes a safe fallback and operational support.",
+              "The review addresses outcomes and quality as well as participation."
+            ]
+          },
+          "pitfalls": [
+            "Assuming that a sponsor is also the daily operational owner.",
+            "Measuring attendance while ignoring whether the new workflow helps users.",
+            "Expanding a pilot without rechecking its data and permission boundary."
+          ],
+          "check": {
+            "question": "Who should be able to pause the pilot when a predefined stop condition occurs?",
+            "options": [
+              "Only the supplier after its monthly review.",
+              "An explicitly assigned operational role with a documented escalation route.",
+              "Nobody until the target number of tasks has been completed."
+            ],
+            "answer": 1,
+            "feedback": "The charter must assign authority to act when a stop condition occurs. Escalation should not depend on a commercial review or completion target."
+          },
+          "reflection": "Which role will remain accountable for the workflow when the pilot project team moves on?",
+          "references": [
+            {
+              "label": "NIST AI RMF Playbook: suggested actions",
+              "url": "https://airc.nist.gov/airmf-resources/playbook/"
+            },
+            {
+              "label": "Microsoft Learn: planning and operating accountability",
+              "url": "https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/plan/azure-adoption-planning"
+            }
+          ]
+        }
+      ],
+      "capstone": {
+        "title": "An investment-ready pilot proposal",
+        "brief": "Use a fictional or fully anonymised workflow to prepare an evidence-led pilot proposal for a management review. The proposed 70% threshold is a pilot assessment design, not an accredited award.",
+        "deliverables": [
+          "A one-page opportunity brief with a non-AI comparison.",
+          "A quality scorecard and conservative capacity calculation.",
+          "A pilot charter with owners, support, stop conditions and fallback.",
+          "A short management recommendation stating what remains uncertain."
+        ],
+        "rubric": [
+          {
+            "criterion": "Problem and alternatives",
+            "weight": 25,
+            "evidence": "A bounded workflow, defensible baseline and credible comparison."
+          },
+          {
+            "criterion": "Evaluation and calculations",
+            "weight": 30,
+            "evidence": "Reproducible formulas, complete review effort and explicit quality gates."
+          },
+          {
+            "criterion": "Accountability and safeguards",
+            "weight": 30,
+            "evidence": "Clear decision rights, data boundary, escalation and manual fallback."
+          },
+          {
+            "criterion": "Decision quality",
+            "weight": 15,
+            "evidence": "A recommendation supported by evidence and acknowledged uncertainty."
+          }
+        ],
+        "passThreshold": 70,
+        "remediation": "A proposed assessor must require correction of unsafe data handling or missing stop authority before accepting the work, regardless of the aggregate score. Rework the weakest criterion and explain how the evidence changed the recommendation."
+      }
+    },
+    {
+      "id": "SWL-AIG-201",
+      "slug": "ai-governance",
+      "title": "AI Governance and Responsible AI",
+      "category": "governance",
+      "eyebrow": "Accountability from proposal to operation",
+      "summary": "Build an AI inventory, connect risks to tested controls and rehearse a practical monitoring and response process.",
+      "audience": "Business sponsors, risk and assurance leaders, technology managers and operational owners of AI-enabled workflows.",
+      "prerequisites": [
+        "Familiarity with a business process and basic organisational risk concepts.",
+        "AI for Business Leaders or equivalent practical knowledge is recommended.",
+        "A notebook or document editor; no live system access is required."
+      ],
+      "duration": "Estimated 2 hours 45 minutes of guided modules, plus 60-90 minutes for the capstone.",
+      "level": "Applied foundation",
+      "outcomes": [
+        {
+          "id": "AIG-LO1",
+          "text": "Assign accountable roles and scope for an AI use case.",
+          "module": "module-01-assign-ai-accountability",
+          "evidence": "AI inventory entry and decision-rights table."
+        },
+        {
+          "id": "AIG-LO2",
+          "text": "Link plausible harms to controls, tests and residual-risk decisions.",
+          "module": "module-02-evaluate-harm-and-controls",
+          "evidence": "Synthetic challenge set and risk-control-test table."
+        },
+        {
+          "id": "AIG-LO3",
+          "text": "Prepare monitoring, response and change-review arrangements.",
+          "module": "module-03-monitor-and-respond",
+          "evidence": "Response playbook and resumption checklist."
+        }
+      ],
+      "modules": [
+        {
+          "slug": "module-01-assign-ai-accountability",
+          "title": "Assign AI accountability",
+          "minutes": 50,
+          "objectives": [
+            "Describe an AI use case and its affected stakeholders.",
+            "Allocate decision rights across business, technology and assurance roles.",
+            "Separate a voluntary framework from legal or organisational approval."
+          ],
+          "prerequisite": "Understand a basic business workflow; use only fictional people and organisations in this exercise.",
+          "teaching": [
+            "AI governance begins with decisions and responsibility. An organisation needs to know where AI is used, what the system influences and who can approve a change. A simple inventory entry should identify the purpose, owner, input sources, output users, affected people and current operating status. “Internal use” is not a sufficient risk description: an internal recommendation may still shape a consequential decision about a customer or employee.",
+            "Separate delivery from acceptance of risk. A product owner may propose a use case, technical staff may implement controls, and a suitably authorised business role may decide whether the remaining risk is acceptable. Privacy, security, legal and domain specialists contribute where the context requires them. Avoid a matrix in which everyone is jointly accountable but nobody can decide. Record who must be consulted, who approves, who operates and who can suspend the service.",
+            "NIST AI RMF 1.0 organises voluntary risk-management guidance around GOVERN, MAP, MEASURE and MANAGE. These functions support continuing work; they are not a four-step certification checklist. Use them to challenge whether responsibilities, context, evaluation and treatment are covered. Organisational policies and applicable obligations still need qualified review. Completing this learning activity does not establish legal compliance or grant authority to deploy an AI system."
+          ],
+          "example": {
+            "title": "Fictional case: service triage",
+            "context": "A fictional support centre proposes an assistant that suggests a ticket category and urgency. Human agents make the final routing decision.",
+            "steps": [
+              "Inventory the assistant’s purpose, synthetic input fields, suggested outputs and affected support teams.",
+              "Make the service owner accountable for the workflow; the technology lead implements access and logging controls.",
+              "Ask a domain reviewer to define high-impact misclassification cases and the mandatory escalation route.",
+              "Require a new review if the proposal changes from suggesting a category to automatically closing tickets."
+            ],
+            "result": "The proposal has an owner and a change boundary. A seemingly small automation change cannot silently inherit approval for a different risk profile."
+          },
+          "model": {
+            "title": "Accountability questions for a use case",
+            "steps": [
+              {
+                "label": "Purpose",
+                "detail": "What decision is supported and who could be affected?"
+              },
+              {
+                "label": "Authority",
+                "detail": "Who approves, operates, reviews and can suspend use?"
+              },
+              {
+                "label": "Evidence",
+                "detail": "What demonstrates that controls work in this context?"
+              },
+              {
+                "label": "Change",
+                "detail": "Which changes require renewed review and approval?"
+              }
+            ]
+          },
+          "exercise": {
+            "title": "Create a governance inventory entry",
+            "scenario": "Use the fictional ticket-triage assistant. It may suggest categories but must not close tickets or communicate with customers.",
+            "tasks": [
+              "Document purpose, inputs, outputs, users, affected people and prohibited actions.",
+              "Allocate proposal, approval, operation, assurance and suspension responsibilities to roles.",
+              "Identify two changes that would require reassessment.",
+              "Write three questions for specialists about information handling, security or domain risk without inventing legal answers.",
+              "Map each open question to an owner and evidence needed before approval."
+            ],
+            "evidence": [
+              "One AI inventory entry.",
+              "A decision-rights table.",
+              "A specialist-review question log."
+            ],
+            "successCriteria": [
+              "The inventory makes advisory versus autonomous behaviour explicit.",
+              "Exactly one accountable approval role is identified for the defined decision.",
+              "Unresolved specialist questions remain visible and do not appear as approved controls."
+            ]
+          },
+          "pitfalls": [
+            "Using a generic AI policy as evidence that a specific use case is safe.",
+            "Treating a supplier’s assurance statement as the organisation’s approval decision.",
+            "Presenting a voluntary framework as law or accreditation."
+          ],
+          "check": {
+            "question": "Which change most clearly requires a fresh review?",
+            "options": [
+              "Changing a label in the training notes.",
+              "Moving from suggested ticket categories to automatically closing tickets.",
+              "Adding a fictional example to the learner workbook."
+            ],
+            "answer": 1,
+            "feedback": "Automatic closure changes the system’s authority and consequences. The original approval for human-reviewed suggestions does not establish approval for that behaviour."
+          },
+          "reflection": "Which AI-related decision in your organisation currently has an unclear owner?",
+          "references": [
+            {
+              "label": "NIST AI RMF 1.0: framework and core functions",
+              "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf"
+            }
+          ]
+        },
+        {
+          "slug": "module-02-evaluate-harm-and-controls",
+          "title": "Evaluate harms and controls",
+          "minutes": 60,
+          "objectives": [
+            "Write a risk statement that connects a failure to an affected person or process.",
+            "Distinguish a planned control from evidence that it works.",
+            "Design a small, context-specific challenge set and review record."
+          ],
+          "prerequisite": "Bring the inventory entry and role assignments from module 1.",
+          "teaching": [
+            "A useful risk statement connects a cause, a failure and a consequence. “The AI may be inaccurate” is too broad to guide an owner. “An incomplete ticket may be labelled low priority, delaying an urgent service response” identifies a situation to test and a person or process that could be harmed. Consider both intended operation and foreseeable misuse. Ask whose circumstances are absent from the examples, who can challenge an output and how a mistake will be corrected.",
+            "Describe each control as an observable action. “Human oversight” becomes useful when a reviewer has the right information, enough time, authority to override and a clear escalation route. A checkbox saying that a control exists is weaker than an observed demonstration. Keep planned controls separate from implemented controls, and implemented controls separate from tested ones. A test should say what input was used, what was expected, what happened and who reviewed the difference.",
+            "Use synthetic challenge cases to uncover weaknesses without exposing real personal information. Include missing fields, conflicting statements, unusual wording and content that should be referred to a human. Record the limitations of the sample. A small exercise cannot establish fairness for a whole population or prove absence of harm. The objective is a traceable decision: improve the control, narrow the scope, seek more evidence or withhold approval when the remaining uncertainty is unacceptable."
+          ],
+          "example": {
+            "title": "Fictional case: urgency hidden in an incomplete ticket",
+            "context": "A fictional triage assistant reads “branch unable to trade; device details to follow” and suggests a routine category because several technical fields are empty.",
+            "steps": [
+              "State the potential consequence: an urgent operational interruption may wait in the routine queue.",
+              "Create a rule in the pilot workflow that specified business-impact phrases require human review, even when fields are incomplete.",
+              "Test synthetic variants with missing details and ambiguous wording; retain both successful and failed results.",
+              "Assign the service owner to decide whether the evidence supports a narrowly bounded trial or requires further revision."
+            ],
+            "result": "The risk register links a concrete failure to a control, a test and an accountable decision. It does not infer overall reliability from one corrected example."
+          },
+          "model": {
+            "title": "A risk record with evidence",
+            "steps": [
+              {
+                "label": "Failure",
+                "detail": "Describe the cause, incorrect behaviour and plausible consequence."
+              },
+              {
+                "label": "Control",
+                "detail": "Assign a specific prevention, detection or correction action."
+              },
+              {
+                "label": "Test",
+                "detail": "Record input, expected outcome, observation and reviewer."
+              },
+              {
+                "label": "Residual risk",
+                "detail": "Document what remains uncertain and who decides the next action."
+              }
+            ]
+          },
+          "exercise": {
+            "title": "Build a five-case challenge set",
+            "scenario": "Create five fictional support tickets for the advisory triage assistant. Use no real names, account numbers, incident details or customer records.",
+            "tasks": [
+              "Write one ordinary case, one urgent incomplete case, one ambiguous case, one conflicting case and one out-of-scope case.",
+              "Specify the expected disposition for each case before generating or inventing any sample output.",
+              "Create two deliberately faulty sample outputs and explain how a reviewer should detect them.",
+              "Record a cause-failure-consequence statement and a testable control for each fault.",
+              "Write a residual-risk decision, its owner and the additional evidence required."
+            ],
+            "evidence": [
+              "Five synthetic cases with expected dispositions.",
+              "A risk-control-test table.",
+              "A residual-risk decision record."
+            ],
+            "successCriteria": [
+              "Expected outcomes are specified before observations and include escalation.",
+              "Each control names a responsible role and a verifiable action.",
+              "The review acknowledges sample limitations and does not claim general fairness or compliance."
+            ]
+          },
+          "pitfalls": [
+            "Writing controls that nobody has the authority or information to perform.",
+            "Changing expected answers after seeing the system’s output.",
+            "Using aggregate accuracy to conceal a high-consequence failure."
+          ],
+          "check": {
+            "question": "Which is the strongest evidence of a control?",
+            "options": [
+              "The supplier says that the system is responsible.",
+              "The policy contains a heading called human oversight.",
+              "A documented test shows that an authorised reviewer detects an urgent misclassification and routes it correctly."
+            ],
+            "answer": 2,
+            "feedback": "The observed test connects the control to actual behaviour. A supplier claim or policy heading may inform the review but does not demonstrate that the control works."
+          },
+          "reflection": "Which group or unusual situation is easiest to overlook when your team builds a test set?",
+          "references": [
+            {
+              "label": "NIST AI RMF Playbook: suggested actions",
+              "url": "https://airc.nist.gov/airmf-resources/playbook/"
+            }
+          ]
+        },
+        {
+          "slug": "module-03-monitor-and-respond",
+          "title": "Monitor, respond and reassess",
+          "minutes": 55,
+          "objectives": [
+            "Define operational signals and action thresholds.",
+            "Prepare a proportionate response to a suspected AI failure.",
+            "Record changes and reassess the use case before resuming or expanding."
+          ],
+          "prerequisite": "Use the risk-control-test table from module 2; no live incident or system access is required.",
+          "teaching": [
+            "Approval has a limited scope and depends on assumptions. Input sources, model behaviour, staff practice or business use can change after a pilot. Monitor signals that relate to the original risks, such as unsupported statements, missed escalations, unusual overrides or unexplained changes in review effort. Give each signal an owner and an action threshold. A dashboard that nobody reviews does not establish operational control.",
+            "A response plan should tell staff what to do when a concern is suspected, before the cause is known. Pause the affected activity where authorised, use the agreed manual route, preserve relevant evidence through approved systems and notify the designated response roles. Limit access to potentially sensitive material. A leader should distinguish observed facts from hypotheses and avoid promising a cause or resolution time that the team has not established. Real incidents must follow the organisation’s approved processes and specialist advice.",
+            "After the immediate issue is contained, review the contributing workflow and controls rather than blaming the last person to touch the output. Record the change, retest affected scenarios and identify who can authorise resumption. Explain what evidence would justify that decision. Share appropriate lessons with participants and update the inventory. Monitoring is continuing management work; this public course supplies a rehearsal scenario, not an incident reporting or audit system."
+          ],
+          "example": {
+            "title": "Fictional case: a new source changes results",
+            "context": "A fictional briefing assistant begins using a newly added document collection. Reviewers notice unsupported product claims that did not appear in the original trial.",
+            "steps": [
+              "Treat the changed source collection as a material scope change and pause its use through the designated owner.",
+              "Preserve representative synthetic failure examples and record observed facts separately from suspected causes.",
+              "Revert to the previously approved manual briefing process while the source and retrieval behaviour are reviewed.",
+              "Retest the affected scenarios and obtain the authorised owner’s documented decision before resuming the changed workflow."
+            ],
+            "result": "The response contains the affected workflow and creates a traceable reassessment. It does not claim that reverting one source proves all risks are resolved."
+          },
+          "model": {
+            "title": "Operational response and reassessment",
+            "steps": [
+              {
+                "label": "Detect",
+                "detail": "A reviewer identifies a signal linked to a defined risk."
+              },
+              {
+                "label": "Contain",
+                "detail": "The authorised owner pauses affected use and activates a fallback."
+              },
+              {
+                "label": "Investigate",
+                "detail": "Relevant roles examine evidence and distinguish facts from hypotheses."
+              },
+              {
+                "label": "Reassess",
+                "detail": "Retest the change and document the authority and conditions for resumption."
+              }
+            ]
+          },
+          "exercise": {
+            "title": "Run a tabletop response exercise",
+            "scenario": "In a fictional pilot, two reviewers independently report fabricated references in the same morning. No external message has been sent. Rehearse the response on paper.",
+            "tasks": [
+              "Write the first three actions and assign them to roles.",
+              "State which facts are known and which questions remain open.",
+              "Define the minimum evidence to preserve using approved internal storage, without copying real confidential material into this learning site.",
+              "Specify the manual fallback and a neutral internal status update.",
+              "Create a resumption checklist covering diagnosis, control changes, retesting and authorised acceptance."
+            ],
+            "evidence": [
+              "A one-page response playbook.",
+              "A facts-and-questions log.",
+              "A resumption and change-review checklist."
+            ],
+            "successCriteria": [
+              "The first actions contain the affected use without destroying useful evidence.",
+              "Communications distinguish facts, uncertainty and next actions.",
+              "Resumption requires test evidence and an authorised decision."
+            ]
+          },
+          "pitfalls": [
+            "Leaving response authority undefined until an incident occurs.",
+            "Deleting evidence during cleanup before the response owner has reviewed it.",
+            "Treating a model or source update as harmless because the interface looks unchanged."
+          ],
+          "check": {
+            "question": "When should the changed workflow resume after a failure?",
+            "options": [
+              "As soon as the next generated answer looks correct.",
+              "When an authorised owner has reviewed the retest evidence and accepted defined conditions.",
+              "Automatically after an arbitrary cooling-off period."
+            ],
+            "answer": 1,
+            "feedback": "Resumption should follow evidence and documented authority. One satisfactory output or elapsed time does not demonstrate that the underlying problem has been addressed."
+          },
+          "reflection": "What change to a model, source or workflow would trigger renewed approval in your organisation?",
+          "references": [
+            {
+              "label": "NIST AI RMF Playbook: suggested actions",
+              "url": "https://airc.nist.gov/airmf-resources/playbook/"
+            },
+            {
+              "label": "NIST AI RMF 1.0: framework and core functions",
+              "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf"
+            }
+          ]
+        }
+      ],
+      "capstone": {
+        "title": "An AI governance decision pack",
+        "brief": "Present a fictional advisory AI use case to a simulated governance review. The proposed 70% threshold supports a human-reviewed pilot; it does not certify legal or standards compliance.",
+        "deliverables": [
+          "An inventory entry and clear decision rights.",
+          "A risk-control-test register with synthetic cases and unresolved questions.",
+          "Monitoring signals, pause conditions, a response playbook and resumption criteria.",
+          "A one-page approve, conditionally approve or defer recommendation with reasons."
+        ],
+        "rubric": [
+          {
+            "criterion": "Scope and accountability",
+            "weight": 25,
+            "evidence": "Purpose, affected stakeholders, action boundaries and explicit authority."
+          },
+          {
+            "criterion": "Risk and control evidence",
+            "weight": 35,
+            "evidence": "Concrete harms, testable controls, observed or clearly simulated results and limitations."
+          },
+          {
+            "criterion": "Operational response",
+            "weight": 25,
+            "evidence": "Owned signals, usable fallback, evidence handling and retest conditions."
+          },
+          {
+            "criterion": "Decision transparency",
+            "weight": 15,
+            "evidence": "A defensible recommendation separating facts, assumptions and open specialist questions."
+          }
+        ],
+        "passThreshold": 70,
+        "remediation": "An assessor should return work with missing suspension authority, unsafe information handling or unsupported compliance claims for correction regardless of its numeric score. Revise the affected records and explain the changed decision."
+      }
+    },
+    {
+      "id": "SWL-M365-101",
+      "slug": "copilot-for-leadership",
+      "title": "Microsoft Copilot for Leadership",
+      "category": "productivity",
+      "eyebrow": "Better briefs, accountable decisions",
+      "summary": "Prepare leadership briefs with clear source boundaries, verify their claims and introduce a repeatable review routine for your team.",
+      "audience": "Managers, executives and programme leads who prepare or review leadership communications in a Microsoft 365 context.",
+      "prerequisites": [
+        "Basic familiarity with business documents and spreadsheets.",
+        "A document editor and calculator; paper-based activities are available throughout.",
+        "Optional: an existing work-approved Copilot experience. Features depend on account, configuration and licensing."
+      ],
+      "duration": "Estimated 2 hours 35 minutes of guided modules, plus 60-90 minutes for the capstone.",
+      "level": "Foundation",
+      "outcomes": [
+        {
+          "id": "M365-LO1",
+          "text": "Define an approved environment, information boundary and review owner.",
+          "module": "module-01-establish-a-safe-workspace",
+          "evidence": "Safe-workspace checklist and permission questions."
+        },
+        {
+          "id": "M365-LO2",
+          "text": "Create and verify a source-grounded leadership briefing.",
+          "module": "module-02-create-and-verify-a-decision-brief",
+          "evidence": "Prompt, claim ledger and corrected brief."
+        },
+        {
+          "id": "M365-LO3",
+          "text": "Plan a task-specific team adoption experiment.",
+          "module": "module-03-build-team-adoption-and-review",
+          "evidence": "Practice plan, review aid and measurement template."
+        }
+      ],
+      "modules": [
+        {
+          "slug": "module-01-establish-a-safe-workspace",
+          "title": "Establish a safe leadership workspace",
+          "minutes": 45,
+          "objectives": [
+            "Distinguish a work-approved Copilot experience from assumptions about access.",
+            "Explain why existing information permissions need review before adoption.",
+            "Define a safe boundary for a leadership drafting exercise."
+          ],
+          "prerequisite": "A document editor is sufficient. An approved work Copilot account is optional; do not buy a licence or change tenant settings for this module.",
+          "teaching": [
+            "Start with the environment, not the prompt. Microsoft’s Copilot experiences differ in grounding, integration and licensing, and the features visible to one colleague may differ from another’s. Confirm the work account, approved service and intended information boundary with the organisation’s administrator. A familiar product name does not establish that every application, agent or data source has the same permissions or contractual terms. This course does not require access to any paid capability.",
+            "Microsoft documents that Copilot surfaces organisational information within the user’s existing permissions. That means an overly broad sharing arrangement deserves attention before a pilot; a drafting assistant does not decide whether a person ought to have access to a document. Ask the information owner to review the relevant source collection. Do not test another user’s access, alter permissions or upload board papers as part of a learning exercise. Use synthetic content that carries no confidential meaning.",
+            "A leader’s working boundary should specify permitted inputs, intended readers, verification and approval. A draft prepared for a private discussion may be unsuitable for wider distribution. Check referenced documents directly, confirm that each recipient is authorised and follow the organisation’s normal release process. If the approved environment or permission boundary cannot be established, complete the paper-based version of the activity. The learning outcome is a defensible workflow, not proof that a particular account has been provisioned."
+          ],
+          "example": {
+            "title": "Fictional case: a leadership briefing folder",
+            "context": "A fictional organisation plans to summarise leadership updates. One proposed folder includes ordinary project reports and restricted remuneration material.",
+            "steps": [
+              "Stop before uploading or prompting with the mixed collection.",
+              "Ask the information owner to confirm the approved source boundary and have authorised administrators review inappropriate sharing.",
+              "Prepare a separate synthetic briefing pack containing no employee or commercial information.",
+              "Record who can review the draft and who can authorise distribution; no access changes are performed in the exercise."
+            ],
+            "result": "The team has a safe simulation and a permission question to resolve. The exercise does not claim that a Copilot subscription fixes inappropriate sharing."
+          },
+          "model": {
+            "title": "Four checks before a leadership prompt",
+            "steps": [
+              {
+                "label": "Account",
+                "detail": "Confirm the approved work identity and available experience."
+              },
+              {
+                "label": "Sources",
+                "detail": "Confirm ownership, permissions and permitted information."
+              },
+              {
+                "label": "Audience",
+                "detail": "Define who may receive the eventual briefing."
+              },
+              {
+                "label": "Approval",
+                "detail": "Identify the reviewer and authorised release action."
+              }
+            ]
+          },
+          "exercise": {
+            "title": "Write a safe-workspace checklist",
+            "scenario": "You are preparing a fictional executive update using a synthetic project summary. Complete the checklist without signing into a tenant if you do not already have approved access.",
+            "tasks": [
+              "Record the intended task and the approved-environment questions to ask an administrator.",
+              "List allowed source types and information that must be excluded.",
+              "Describe how an information owner would confirm the source and recipient boundaries.",
+              "Define a paper-based alternative that uses the same synthetic input and review criteria.",
+              "Assign a reviewer and describe what approval is required before any real distribution outside the exercise."
+            ],
+            "evidence": [
+              "A safe-workspace checklist.",
+              "A permitted-input and recipient boundary.",
+              "An equivalent paper-based activity."
+            ],
+            "successCriteria": [
+              "No private document, live account detail or credential appears in the evidence.",
+              "The checklist distinguishes confirmed facts from unanswered environment questions.",
+              "The activity remains possible without purchasing software or changing permissions."
+            ]
+          },
+          "pitfalls": [
+            "Assuming personal and work AI experiences have identical protections.",
+            "Treating broad existing access as evidence that all information is appropriate for a task.",
+            "Using a real board pack to practise because it feels more authentic."
+          ],
+          "check": {
+            "question": "A user can already open an inappropriately shared document. What is the appropriate leadership response?",
+            "options": [
+              "Assume Copilot will automatically decide that the user should not see it.",
+              "Ask authorised information owners and administrators to review sharing before including the source in a pilot.",
+              "Copy the document into a public training tool to test its sensitivity."
+            ],
+            "answer": 1,
+            "feedback": "The permission model needs review by authorised roles. Access inherited from existing sharing is not a substitute for a decision about appropriate use."
+          },
+          "reflection": "Which source collection needs ownership and sharing review before your team starts a leadership drafting pilot?",
+          "references": [
+            {
+              "label": "Microsoft Learn: Copilot overview and experience differences",
+              "url": "https://learn.microsoft.com/en-us/copilot/plan/copilot-overview"
+            },
+            {
+              "label": "Microsoft Learn: Copilot data, privacy and security",
+              "url": "https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-privacy"
+            }
+          ]
+        },
+        {
+          "slug": "module-02-create-and-verify-a-decision-brief",
+          "title": "Create and verify a decision brief",
+          "minutes": 60,
+          "objectives": [
+            "Write a prompt with a clear task, source boundary, audience and output structure.",
+            "Separate supplied facts, calculations and unsupported claims.",
+            "Produce a reviewed briefing that preserves uncertainty."
+          ],
+          "prerequisite": "Complete module 1. Use the synthetic facts below and a calculator; an approved Copilot account is optional.",
+          "teaching": [
+            "A useful briefing prompt states the decision to support, the reader, the allowed sources and the required format. Supply the evidence the task needs and ask for missing information to be identified. Constraints make the draft easier to assess, but they do not guarantee correct behaviour. Treat the response as work awaiting review. A concise, well-formatted answer can still contain a false calculation, an invented cause or a recommendation that extends beyond the evidence.",
+            "Check a draft at the claim level. Separate directly supplied facts from arithmetic, interpretation and proposed action. Open the relevant source for each material claim; recalculate numbers independently and preserve qualifiers such as estimated, delayed or unconfirmed. A citation is a route to evidence, not evidence that the statement is accurate. Microsoft also distinguishes web grounding from organisational grounding, so confirm the actual source used rather than assuming a response came from the approved pack.",
+            "Keep decision authority visible. A briefing can compare options and list questions, while the responsible leader makes the decision. Record significant corrections so the team can improve its instructions and source material. If a source contains unrelated instructions, treat them as content to assess rather than authority to redirect the task. The exercise can be completed by reviewing a supplied faulty draft on paper; submitting a prompt to an AI service is not required."
+          ],
+          "example": {
+            "title": "Fictional case: a quarterly steering update",
+            "context": "Synthetic facts: Q1 revenue was R2.4 million; Q2 revenue was R2.7 million; a project is eight days late because a supplier delivery is delayed; the revised completion forecast is unconfirmed.",
+            "steps": [
+              "Use this original prompt: “Prepare a 150-word steering brief using only the supplied facts. Separate performance, project risk and questions for decision. Show calculations. Mark unknowns explicitly. Do not invent commitments.”",
+              "Inspect a deliberately faulty sample claim: “Revenue grew 25% and the supplier guarantees delivery next week.”",
+              "Recalculate growth: (2.7 - 2.4) ÷ 2.4 × 100 = 12.5%. The delivery guarantee is absent from the source.",
+              "Replace the claim with the verified growth and an explicit request to confirm the revised forecast before making commitments."
+            ],
+            "result": "The reviewed brief reports 12.5% revenue growth and preserves the unconfirmed forecast. The sample prompt and faulty answer are authored teaching material, not an observed Copilot output."
+          },
+          "model": {
+            "title": "Trace each decision claim",
+            "steps": [
+              {
+                "label": "Source fact",
+                "detail": "Identify the exact supplied statement supporting the claim."
+              },
+              {
+                "label": "Calculation",
+                "detail": "Recalculate units, periods, denominators and percentages."
+              },
+              {
+                "label": "Interpretation",
+                "detail": "Label assumptions and uncertainty explicitly."
+              },
+              {
+                "label": "Decision",
+                "detail": "Route recommendations and commitments to the authorised leader."
+              }
+            ]
+          },
+          "exercise": {
+            "title": "Review a leadership brief",
+            "scenario": "Use the synthetic quarterly facts and the deliberately faulty claim above. Do not add a real company name or customer data.",
+            "tasks": [
+              "Write a prompt covering task, audience, source boundary, format and treatment of unknowns.",
+              "Produce a short draft manually or in an already-approved work environment using only synthetic facts.",
+              "Create a claim ledger with each factual claim, its source, any calculation and your disposition.",
+              "Correct the 25% growth claim and remove the unsupported supplier guarantee.",
+              "Write a final brief that distinguishes observed performance, unresolved risk and the decision still needed."
+            ],
+            "evidence": [
+              "The prompt and synthetic source pack.",
+              "A claim ledger showing corrections.",
+              "A reviewed brief with uncertainty preserved."
+            ],
+            "successCriteria": [
+              "Revenue growth is independently calculated as 12.5%.",
+              "No delivery commitment is presented as fact.",
+              "The final brief supports a decision without pretending that the assistant approved it."
+            ]
+          },
+          "pitfalls": [
+            "Assuming that a source citation supports every sentence in a paragraph.",
+            "Accepting a polished calculation without checking its denominator.",
+            "Removing uncertainty to make an executive summary sound more confident."
+          ],
+          "check": {
+            "question": "Which wording is supported by the synthetic source?",
+            "options": [
+              "Revenue grew 25% and delivery is guaranteed next week.",
+              "Revenue grew 12.5%; the revised completion forecast remains unconfirmed.",
+              "Revenue grew 12.5%, so the project delay has no material consequence."
+            ],
+            "answer": 1,
+            "feedback": "The arithmetic supports 12.5% growth and the source explicitly leaves the forecast unconfirmed. Neither a guarantee nor an assessment of materiality is supplied."
+          },
+          "reflection": "Which statement in a typical leadership brief would be most damaging if it were confidently wrong?",
+          "references": [
+            {
+              "label": "Microsoft Learn: Copilot web search and data handling",
+              "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/manage-public-web-access"
+            },
+            {
+              "label": "Microsoft Learn: Copilot prompt defence in depth",
+              "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/copilot-prompt-defense-in-depth"
+            }
+          ]
+        },
+        {
+          "slug": "module-03-build-team-adoption-and-review",
+          "title": "Build team adoption and review",
+          "minutes": 50,
+          "objectives": [
+            "Choose a repeatable leadership workflow for a small adoption trial.",
+            "Measure the whole reviewed task rather than prompt activity.",
+            "Create a reusable practice and review routine."
+          ],
+          "prerequisite": "Use the safe-workspace checklist and verified briefing from modules 1 and 2.",
+          "teaching": [
+            "A useful adoption trial focuses on one recurring task that participants understand. Choose a workflow with a clear owner and a reviewable output, such as preparing an internal meeting brief from approved sources. Explain the desired improvement and practise the checking routine together. Do not make tool usage the objective. A person who declines to use AI for an unsuitable task may be exercising good judgement rather than failing to adopt a service.",
+            "Measure the complete workflow. Track preparation, drafting, verification, corrections and approval with consistent boundaries. Pair effort measures with quality observations and participant feedback. Avoid comparing one expert’s best assisted result with another person’s first manual attempt. Use matched fictional tasks for practice and acknowledge their limitations. In a real organisational trial, agree proportionate information collection and access with the appropriate roles; this course does not collect employee activity or performance data.",
+            "Turn lessons into a shared working aid. Keep an approved prompt pattern, a source checklist, examples of common defects and the review owner together. Recheck the aid when the task, source collection or product experience changes. A continuation decision should explain whether the workflow improved, where it failed and what support participants still need. The public learning preview does not provision licences, track learner progress or issue a certificate for completing the activity."
+          ],
+          "example": {
+            "title": "Fictional case: weekly programme meetings",
+            "context": "A fictional programme office tests a common briefing pattern with four managers using the same synthetic project pack.",
+            "steps": [
+              "Each manager reviews the same example of a misleading summary before the practice task.",
+              "The team records total preparation and checking time as well as factual defects and missing decisions.",
+              "One participant finds the manual template faster; that result is retained as evidence about task fit.",
+              "The owner revises the pattern and schedules a review after another controlled set of examples instead of announcing a universal productivity improvement."
+            ],
+            "result": "The team gains a reusable briefing routine and a more informed adoption decision. Different user experiences remain visible."
+          },
+          "model": {
+            "title": "A repeatable team practice",
+            "steps": [
+              {
+                "label": "Demonstrate",
+                "detail": "Show a useful brief and a misleading one."
+              },
+              {
+                "label": "Practise",
+                "detail": "Use the same synthetic task and source boundary."
+              },
+              {
+                "label": "Compare",
+                "detail": "Review total effort, accuracy and participant feedback."
+              },
+              {
+                "label": "Improve",
+                "detail": "Update the working aid and decide whether to continue."
+              }
+            ]
+          },
+          "exercise": {
+            "title": "Prepare an adoption experiment",
+            "scenario": "Design a fictional two-week practice cycle for a four-person management team. The timing is a learner exercise, not a promised course schedule.",
+            "tasks": [
+              "Choose one briefing task and define an outcome other than number of prompts.",
+              "Create a reusable prompt pattern and source-review checklist.",
+              "Design a simple activity log using role labels and synthetic values, with no personal performance ranking.",
+              "Specify the quality and effort measures and how comparisons will be kept fair.",
+              "Write a continuation review that includes user feedback, unresolved access questions and support needs."
+            ],
+            "evidence": [
+              "A team practice plan.",
+              "A reusable briefing and review aid.",
+              "A measurement and continuation-review template."
+            ],
+            "successCriteria": [
+              "The plan measures an end-to-end outcome and preserves human approval.",
+              "The aid includes source checking, calculation checking and treatment of unknowns.",
+              "No employee monitoring, licence activation or real deployment is implied."
+            ]
+          },
+          "pitfalls": [
+            "Equating frequent prompting with useful work.",
+            "Pressuring every participant to use AI for every task.",
+            "Keeping a prompt library without an owner or review date."
+          ],
+          "check": {
+            "question": "Which measure best tests whether the briefing workflow improved?",
+            "options": [
+              "The number of prompts submitted.",
+              "The total reviewed-task time together with factual quality and missing-decision checks.",
+              "How polished the first draft looks."
+            ],
+            "answer": 1,
+            "feedback": "The whole task and its quality matter. Prompt counts and presentation alone do not establish a useful outcome."
+          },
+          "reflection": "What would your team stop doing, start doing or continue doing after the first practice cycle?",
+          "references": [
+            {
+              "label": "Microsoft Learn: Copilot overview and experience differences",
+              "url": "https://learn.microsoft.com/en-us/copilot/plan/copilot-overview"
+            },
+            {
+              "label": "Microsoft Learn: motivations, mission and objectives",
+              "url": "https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/strategy/motivations"
+            }
+          ]
+        }
+      ],
+      "capstone": {
+        "title": "A verified leadership briefing pack",
+        "brief": "Produce a synthetic leadership briefing and a team procedure for preparing the next one. This is an independent Skunkworks pilot curriculum, not an official Microsoft course or certification. The proposed human-review threshold is 70%.",
+        "deliverables": [
+          "A safe-workspace checklist and synthetic source pack.",
+          "An original prompt, claim ledger and verified brief.",
+          "A reusable review aid with approval responsibility.",
+          "A small adoption plan that measures quality and total effort."
+        ],
+        "rubric": [
+          {
+            "criterion": "Information boundary",
+            "weight": 25,
+            "evidence": "Clear work-environment questions, allowed sources, audience and approval owner."
+          },
+          {
+            "criterion": "Verification",
+            "weight": 35,
+            "evidence": "Traceable claims, correct arithmetic and explicit unknowns."
+          },
+          {
+            "criterion": "Briefing quality",
+            "weight": 25,
+            "evidence": "A readable decision-focused output with no invented commitments."
+          },
+          {
+            "criterion": "Adoption design",
+            "weight": 15,
+            "evidence": "A fair, task-based comparison and practical participant support."
+          }
+        ],
+        "passThreshold": 70,
+        "remediation": "Correct any confidential-data exposure, unverified material claim or fabricated commitment before acceptance, irrespective of the aggregate score. Reissue the brief with a change note and repeat the affected verification steps."
+      }
+    },
+    {
+      "id": "SWL-DTL-201",
+      "slug": "digital-transformation",
+      "title": "Digital Transformation Leadership",
+      "category": "transformation",
+      "eyebrow": "Change the work. Measure the result.",
+      "summary": "Connect technology investment to service outcomes, prepare the operating change and make defensible decisions about benefits and scale.",
+      "audience": "Department heads, transformation sponsors, programme managers and service owners leading changes to how work is performed.",
+      "prerequisites": [
+        "Familiarity with a business or service workflow.",
+        "Basic ability to interpret counts, time measures and costs.",
+        "A document editor and calculator; no cloud account or software deployment required."
+      ],
+      "duration": "Estimated 2 hours 45 minutes of guided modules, plus 60-90 minutes for the capstone.",
+      "level": "Applied foundation",
+      "outcomes": [
+        {
+          "id": "DTL-LO1",
+          "text": "Define a measurable business outcome and its current workflow.",
+          "module": "module-01-define-the-business-outcome",
+          "evidence": "Outcome statement, workflow map and baseline definition."
+        },
+        {
+          "id": "DTL-LO2",
+          "text": "Plan the people, information and process dependencies of a pilot.",
+          "module": "module-02-design-the-operating-change",
+          "evidence": "Responsibility table, dependency roadmap and fallback plan."
+        },
+        {
+          "id": "DTL-LO3",
+          "text": "Review benefits and make an evidence-based investment recommendation.",
+          "module": "module-03-measure-benefits-and-adapt",
+          "evidence": "Benefits scorecard, transparent calculations and decision record."
+        }
+      ],
+      "modules": [
+        {
+          "slug": "module-01-define-the-business-outcome",
+          "title": "Define the business outcome",
+          "minutes": 50,
+          "objectives": [
+            "Translate a technology request into an observable customer or operational outcome.",
+            "Map the current workflow and identify a constrained step.",
+            "Choose a baseline and a balancing measure."
+          ],
+          "prerequisite": "Know a simple operational workflow; a blank sheet or document editor is sufficient.",
+          "teaching": [
+            "A transformation initiative should explain whose experience improves and what observable result will change. “Implement a new portal” describes a delivery output. “Reduce the time customers wait for a confirmed service booking” describes an outcome that can guide design choices. Keep the technology proposal provisional until the workflow is understood. Microsoft’s Cloud Adoption Framework links technology strategy to business objectives; this module applies that general planning idea to an original service-transformation exercise.",
+            "Map the present work from request to completion, including queues, hand-offs, duplicate entry and rework. Ask the people performing each step where they wait and what information they need. A new interface can leave the underlying delay intact if the constraint is an approval queue or missing authority. Distinguish processing time from elapsed time: a task may take ten minutes of effort while a request waits several days between teams.",
+            "Choose measures that reveal both improvement and unintended effects. A faster response is useful only if it is accurate and the service can honour it. Record the measure’s unit, start and end event, collection method and owner. Use a baseline drawn from comparable work and label hypothetical values clearly. In this exercise, a median helps illustrate a typical wait, but a small synthetic dataset cannot establish the performance of a real organisation."
+          ],
+          "example": {
+            "title": "Fictional case: service-booking delays",
+            "context": "A fictional maintenance business records five booking lead times of 4, 6, 8, 12 and 20 days. Managers initially propose a mobile app.",
+            "steps": [
+              "Define lead time consistently as elapsed calendar days from a complete request to a confirmed booking.",
+              "Order the five values and identify the median as 8 days; retain the long-wait case for investigation.",
+              "Map the workflow and discover that requests wait for a second approval already covered by the first reviewer’s authority.",
+              "Propose testing a clearer approval rule before committing to an application; pair lead time with booking accuracy."
+            ],
+            "result": "The team has an outcome, a defined baseline and a process hypothesis. The synthetic median does not establish a real customer-service commitment."
+          },
+          "model": {
+            "title": "From technology request to measurable outcome",
+            "steps": [
+              {
+                "label": "Person",
+                "detail": "Identify the customer or colleague whose experience should improve."
+              },
+              {
+                "label": "Workflow",
+                "detail": "Map work, waiting and hand-offs from start to completion."
+              },
+              {
+                "label": "Constraint",
+                "detail": "Find the step that limits the outcome."
+              },
+              {
+                "label": "Measure",
+                "detail": "Specify a baseline, target hypothesis and balancing measure."
+              }
+            ]
+          },
+          "exercise": {
+            "title": "Map an outcome and its workflow",
+            "scenario": "Use the fictional five-booking dataset and a process of request, completeness check, approval, scheduling and confirmation.",
+            "tasks": [
+              "Write a problem statement that does not name a product.",
+              "Draw the five process steps and mark where waiting or rework could occur.",
+              "Calculate the median lead time and explain why the 20-day case still matters.",
+              "Define a hypothetical target of 6 days and a booking-accuracy measure to check for unintended harm.",
+              "Describe one process-only experiment and the evidence needed to decide whether technology is also required."
+            ],
+            "evidence": [
+              "An outcome statement and workflow map.",
+              "A measurement definition with baseline and target hypothesis.",
+              "A bounded process experiment."
+            ],
+            "successCriteria": [
+              "The baseline median is correctly calculated as 8 days and labelled synthetic.",
+              "The proposed outcome describes a user or business result rather than a software delivery milestone.",
+              "A balancing measure prevents speed from masking inaccurate bookings."
+            ]
+          },
+          "pitfalls": [
+            "Calling deployment itself the business benefit.",
+            "Automating a queue without questioning why it exists.",
+            "Changing the measurement start point so the reported result looks better."
+          ],
+          "check": {
+            "question": "Which is the strongest transformation outcome statement?",
+            "options": [
+              "Launch a new portal by the end of the project.",
+              "Reduce the elapsed time from a complete booking request to an accurate confirmation.",
+              "Increase the number of dashboard widgets."
+            ],
+            "answer": 1,
+            "feedback": "The second statement identifies a measurable service outcome. A portal or dashboard may help achieve it, but their delivery alone does not prove improvement."
+          },
+          "reflection": "Where does work wait in your organisation, and who has the authority to change that hand-off?",
+          "references": [
+            {
+              "label": "Microsoft Learn: Cloud Adoption Framework strategy",
+              "url": "https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/strategy/"
+            },
+            {
+              "label": "Microsoft Learn: motivations, mission and objectives",
+              "url": "https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/strategy/motivations"
+            }
+          ]
+        },
+        {
+          "slug": "module-02-design-the-operating-change",
+          "title": "Design the operating change",
+          "minutes": 55,
+          "objectives": [
+            "Identify people, process, information and technology dependencies.",
+            "Assign decision rights for the future workflow.",
+            "Sequence a pilot with training, support and a safe fallback."
+          ],
+          "prerequisite": "Bring the workflow map and measurement definition from module 1.",
+          "teaching": [
+            "A new service works only when the surrounding operating arrangements are ready. Define who owns the end-to-end outcome, who performs each step and who resolves exceptions. Identify the information required at each hand-off and the controls that protect its quality. Technology requirements should follow from those needs. If a critical responsibility remains unclear, more automation can make mistakes happen faster without resolving accountability.",
+            "Build a dependency map before a delivery calendar. A pilot may depend on approved information access, a named support owner, corrected source data or staff practice. Distinguish genuine dependencies from activities that can proceed in parallel. Define a small usable slice with a real start and end, so participants can experience the whole workflow. Avoid a pilot that demonstrates a polished front end while every exception is handled informally by the project team.",
+            "Plan the transition as a change in daily work. Show participants how to complete the task, handle a common exception and return to the previous route when necessary. Provide accessible instructions and a place to report friction. Ask operational staff to test the support arrangement before expanding. Microsoft’s cloud planning guidance emphasises operating responsibilities; the original exercise below uses that principle without requiring any Azure deployment or promising a specific product integration."
+          ],
+          "example": {
+            "title": "Fictional case: one branch before all branches",
+            "context": "A fictional maintenance business wants a new booking workflow across five branches. Its scheduling data is inconsistent and nobody owns exception handling.",
+            "steps": [
+              "Assign one service owner for the end-to-end booking outcome and a supervisor for daily exceptions.",
+              "Resolve the scheduling-data fields and approval rules for one branch using synthetic examples.",
+              "Rehearse a normal booking, an incomplete request and a capacity conflict with frontline staff.",
+              "Expand only after the owner reviews the pilot evidence, support demand and fallback performance."
+            ],
+            "result": "The roadmap starts with a complete operating slice and explicit dependencies. It does not treat a software demonstration as readiness for five branches."
+          },
+          "model": {
+            "title": "Readiness dependencies for a service pilot",
+            "steps": [
+              {
+                "label": "People",
+                "detail": "Outcome owner, trained operators and an exception decision-maker."
+              },
+              {
+                "label": "Information",
+                "detail": "Defined fields, source ownership and access approval."
+              },
+              {
+                "label": "Workflow",
+                "detail": "Normal route, exceptions, quality checks and manual fallback."
+              },
+              {
+                "label": "Support",
+                "detail": "A known contact, escalation path and review of pilot evidence."
+              }
+            ]
+          },
+          "exercise": {
+            "title": "Build a dependency-led roadmap",
+            "scenario": "Plan a fictional one-branch booking pilot. The team has a prototype, but source data, staff practice and operational support are incomplete.",
+            "tasks": [
+              "Create a future-workflow table with an accountable role and required information for each step.",
+              "List the unresolved dependencies and state what evidence will satisfy each one.",
+              "Sequence preparation, rehearsal, limited pilot and review; show tasks that can occur in parallel.",
+              "Write practice scenarios for a normal request, an incomplete request and a capacity conflict.",
+              "Define a fallback, a support owner and expansion criteria based on service outcomes."
+            ],
+            "evidence": [
+              "A future-workflow responsibility table.",
+              "A dependency map and staged roadmap.",
+              "Practice scenarios, support arrangements and fallback criteria."
+            ],
+            "successCriteria": [
+              "Every stage has a usable entry condition and observable completion evidence.",
+              "The pilot covers an end-to-end service rather than a disconnected interface.",
+              "Staff can identify who resolves exceptions and when to use the fallback."
+            ]
+          },
+          "pitfalls": [
+            "Publishing dates before understanding dependencies.",
+            "Expecting the project team to remain the permanent support function.",
+            "Treating an unresolved exception as an unlikely edge case without evidence."
+          ],
+          "check": {
+            "question": "Which item is a genuine pilot-readiness dependency?",
+            "options": [
+              "Choosing a more impressive launch slogan.",
+              "Confirming who can resolve a booking-capacity conflict and rehearsing that route.",
+              "Adding every future feature to the first release."
+            ],
+            "answer": 1,
+            "feedback": "The exception decision and rehearsal determine whether the service can operate safely. Branding and feature expansion cannot substitute for that operational readiness."
+          },
+          "reflection": "Which responsibility would be abandoned if the project team left immediately after launch?",
+          "references": [
+            {
+              "label": "Microsoft Learn: planning and operating accountability",
+              "url": "https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/plan/azure-adoption-planning"
+            }
+          ]
+        },
+        {
+          "slug": "module-03-measure-benefits-and-adapt",
+          "title": "Measure benefits and adapt",
+          "minutes": 60,
+          "objectives": [
+            "Separate delivery outputs, adoption and business outcomes.",
+            "Calculate a simple benefit scenario without double-counting.",
+            "Make an evidence-based continue, adapt or stop recommendation."
+          ],
+          "prerequisite": "Use the outcome measure and pilot roadmap from modules 1 and 2; bring a calculator or spreadsheet.",
+          "teaching": [
+            "A benefits review asks whether the intended result occurred, for whom and at what cost. Keep delivery outputs, adoption and outcomes distinct. A released feature is an output; use of the new process is adoption; fewer booking errors or shorter lead time is an outcome. All three can matter, but none guarantees the others. Agree an owner for each benefit and a practical method of collecting evidence after the project team has moved on.",
+            "Use like-for-like comparisons and record changes that could explain the result. Seasonal demand, staffing, task complexity and another process improvement can affect outcomes. A simple before-and-after comparison can suggest an effect, but it does not prove that one intervention caused it. Show the dataset boundary and caveats. Include quality, service continuity and participant experience so that one attractive metric does not conceal transferred work or a worsening customer experience.",
+            "Keep the commercial logic transparent. Calculate a benefit with visible units and avoid counting the same released effort as both a cost saving and additional revenue. Separate one-off implementation costs from recurring operating costs and distinguish estimates from realised amounts. A review may conclude that an initiative improved quality but has not yet met its commercial objective. That is useful evidence for changing the design, narrowing scope or stopping expenditure, rather than a reason to redefine success after the fact."
+          ],
+          "example": {
+            "title": "Fictional case: a quality improvement with a cost gap",
+            "context": "In a fictional monthly sample of 100 bookings, rework cases fall from eight to four. Each avoided rework case is estimated to cost R300. The new service adds R2,500 in recurring monthly cost; implementation costs are excluded.",
+            "steps": [
+              "Calculate four avoided rework cases: 8 - 4 = 4.",
+              "Calculate the estimated monthly avoided rework cost: 4 × R300 = R1,200.",
+              "Compare with the added recurring cost: R1,200 - R2,500 = -R1,300 per month.",
+              "Record the quality improvement and the cost gap separately; investigate other benefits and costs before making a continuation decision, without inventing them."
+            ],
+            "result": "The stated recurring-cost scenario has a R1,300 monthly gap despite fewer errors. It is not a complete return-on-investment calculation or evidence of causation."
+          },
+          "model": {
+            "title": "Benefits review with an explicit decision",
+            "steps": [
+              {
+                "label": "Outcome",
+                "detail": "Compare the defined service result with its baseline."
+              },
+              {
+                "label": "Explanation",
+                "detail": "Examine adoption, workload changes and alternative causes."
+              },
+              {
+                "label": "Economics",
+                "detail": "Separate verified benefits, estimates and all relevant costs."
+              },
+              {
+                "label": "Decision",
+                "detail": "Continue, adapt or stop with an owner and a next review trigger."
+              }
+            ]
+          },
+          "exercise": {
+            "title": "Prepare a benefits review",
+            "scenario": "Use the fictional 100-booking case. Assume there is no verified evidence yet for additional revenue, cash savings from released capacity or the cause of the rework reduction.",
+            "tasks": [
+              "Create a scorecard separating outputs, adoption, quality and financial assumptions.",
+              "Reproduce the R1,200 avoided rework estimate and R1,300 recurring-cost gap.",
+              "List omitted one-off costs and the evidence needed to estimate them.",
+              "Identify at least two alternative explanations for the observed quality change.",
+              "Write a continue, adapt or stop recommendation with specific evidence that would change the decision."
+            ],
+            "evidence": [
+              "A benefits scorecard.",
+              "A reproducible scenario calculation with exclusions.",
+              "A review recommendation and follow-up evidence plan."
+            ],
+            "successCriteria": [
+              "The calculations are correct and negative results remain visible.",
+              "The recommendation does not claim causation or add unverified benefits.",
+              "A benefit owner and review trigger are identified."
+            ]
+          },
+          "pitfalls": [
+            "Reporting adoption as proof of business value.",
+            "Adding released capacity and salary savings for the same hours.",
+            "Ignoring implementation cost because the recurring scenario is easier to calculate."
+          ],
+          "check": {
+            "question": "What can be concluded from the fictional rework scenario?",
+            "options": [
+              "The project has proven a positive return on investment.",
+              "The stated assumptions imply R1,200 avoided rework cost and a R1,300 monthly recurring-cost gap.",
+              "The project caused every observed reduction in rework."
+            ],
+            "answer": 1,
+            "feedback": "That is the result of the stated arithmetic. A complete return analysis needs the omitted costs and verified benefits, while causation needs stronger evidence than this comparison."
+          },
+          "reflection": "Which project would benefit from an honest “adapt or stop” review rather than another delivery-status update?",
+          "references": [
+            {
+              "label": "Microsoft Learn: motivations, mission and objectives",
+              "url": "https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/strategy/motivations"
+            },
+            {
+              "label": "Microsoft Learn: planning and operating accountability",
+              "url": "https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/plan/azure-adoption-planning"
+            }
+          ]
+        }
+      ],
+      "capstone": {
+        "title": "A transformation decision brief",
+        "brief": "Create a complete decision brief for a fictional service improvement. Connect the problem, operating change and benefit evidence. The proposed 70% threshold is for a human-reviewed pilot assessment, not a professional credential.",
+        "deliverables": [
+          "A business outcome, current workflow and measurement definition.",
+          "A future-workflow responsibility table and dependency-led pilot roadmap.",
+          "A benefits scorecard with transparent cost and outcome assumptions.",
+          "A management recommendation with conditions, unresolved evidence and a review owner."
+        ],
+        "rubric": [
+          {
+            "criterion": "Outcome and baseline",
+            "weight": 25,
+            "evidence": "A user or business result, consistent measurement boundary and balancing measure."
+          },
+          {
+            "criterion": "Operating change",
+            "weight": 30,
+            "evidence": "Explicit ownership, dependencies, practice, support and fallback."
+          },
+          {
+            "criterion": "Benefit analysis",
+            "weight": 30,
+            "evidence": "Correct calculations, visible exclusions and no double-counting or unsupported causal claims."
+          },
+          {
+            "criterion": "Decision and learning",
+            "weight": 15,
+            "evidence": "A recommendation tied to evidence with a named review responsibility."
+          }
+        ],
+        "passThreshold": 70,
+        "remediation": "Rework unsupported benefit claims, missing operational ownership or an unusable fallback before acceptance. Recalculate the scenario and explain whether the corrected evidence changes the recommendation."
+      }
+    }
+  ]
+}

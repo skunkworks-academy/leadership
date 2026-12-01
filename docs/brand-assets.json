@@ -1,0 +1,122 @@
+{
+  "academyCommit": "36a2aa3e21fc9603c58ad9af561dc600a0e6a793",
+  "brandCommit": "821efe77731e5bd8af88afbb2aa7f8269155ef4d",
+  "assets": [
+    {
+      "path": "assets/brand/tokens.css",
+      "source": "brand/tokens.css",
+      "upstream_sha256": "98abe9aff53cd28f66d6fb1f03e6a016dc35581c5a68206ebffa8d9db37c542e",
+      "vendored_sha256": "98abe9aff53cd28f66d6fb1f03e6a016dc35581c5a68206ebffa8d9db37c542e",
+      "changes": "Unmodified upstream asset."
+    },
+    {
+      "path": "assets/brand/components.css",
+      "source": "brand/components.css",
+      "upstream_sha256": "5f3af38de7f95eb53a5ce8f3552516731360bf75cb8bece0360e886b253aa0a3",
+      "vendored_sha256": "5f3af38de7f95eb53a5ce8f3552516731360bf75cb8bece0360e886b253aa0a3",
+      "changes": "Unmodified upstream asset."
+    },
+    {
+      "path": "assets/brand/components.js",
+      "source": "brand/components.js",
+      "upstream_sha256": "9bd5eebd89d0d632f8dc74c6596dcfe619a7a4c87c8f15ba1b8e487ed141af0a",
+      "vendored_sha256": "9bd5eebd89d0d632f8dc74c6596dcfe619a7a4c87c8f15ba1b8e487ed141af0a",
+      "changes": "Unmodified upstream asset."
+    },
+    {
+      "path": "assets/brand/tokens.json",
+      "source": "brand/tokens.json",
+      "upstream_sha256": "a55949e919ae27ac66c1c06ca1116461e2f6b13cee8e5e206e6cb058b2d683d0",
+      "vendored_sha256": "a55949e919ae27ac66c1c06ca1116461e2f6b13cee8e5e206e6cb058b2d683d0",
+      "changes": "Unmodified upstream asset."
+    },
+    {
+      "path": "assets/images/favicon-black.png",
+      "source": "academy-www/images/favicon-black.png",
+      "upstream_sha256": "23061c0c0a845f8641f5bdc645ae1b2af34525ba5df485195b13ecbc1ae86668",
+      "vendored_sha256": "23061c0c0a845f8641f5bdc645ae1b2af34525ba5df485195b13ecbc1ae86668",
+      "changes": "Unmodified upstream asset."
+    },
+    {
+      "path": "assets/images/logo-white.svg",
+      "source": "academy-www/images/logo-white.svg",
+      "upstream_sha256": "5d4acbeb1e445867811d60de5f8a91b8e277cd7513c219c2eb40c4156dcac4a8",
+      "vendored_sha256": "5d4acbeb1e445867811d60de5f8a91b8e277cd7513c219c2eb40c4156dcac4a8",
+      "changes": "Unmodified upstream asset."
+    },
+    {
+      "path": "assets/images/logo-black.svg",
+      "source": "academy-www/images/logo-black.svg",
+      "upstream_sha256": "2b43c3c0faab9da443b8462b3cef8b892c526f7304fa8a6655282e5be0993219",
+      "vendored_sha256": "2b43c3c0faab9da443b8462b3cef8b892c526f7304fa8a6655282e5be0993219",
+      "changes": "Unmodified upstream asset."
+    },
+    {
+      "path": "assets/images/favicon-search.png",
+      "source": "academy-www/images/favicon-search.png",
+      "upstream_sha256": "d163e9927772909c23adf818cf89b62e558d63314a7284e2567ac34dafbaf6c3",
+      "vendored_sha256": "d163e9927772909c23adf818cf89b62e558d63314a7284e2567ac34dafbaf6c3",
+      "changes": "Unmodified upstream asset."
+    },
+    {
+      "path": "assets/images/favicon-search-dark.png",
+      "source": "academy-www/images/favicon-search-dark.png",
+      "upstream_sha256": "d163e9927772909c23adf818cf89b62e558d63314a7284e2567ac34dafbaf6c3",
+      "vendored_sha256": "d163e9927772909c23adf818cf89b62e558d63314a7284e2567ac34dafbaf6c3",
+      "changes": "Unmodified upstream asset."
+    },
+    {
+      "path": "assets/images/apple-touch-icon.png",
+      "source": "academy-www/images/apple-touch-icon.png",
+      "upstream_sha256": "154cc7b54bda6109f9f17c3d1e8f62af552e837069449e5c31271d1678b2e9aa",
+      "vendored_sha256": "154cc7b54bda6109f9f17c3d1e8f62af552e837069449e5c31271d1678b2e9aa",
+      "changes": "Unmodified upstream asset."
+    },
+    {
+      "path": "assets/skunkworks-ui.js",
+      "source": "academy-www/assets/skunkworks-ui.js",
+      "upstream_sha256": "ac8043106c34ad79bcb007d669be5cb9815bb6c4cae1133cc36fe3bd18658e8c",
+      "vendored_sha256": "881f9743858953a03d11f6041c7c03b129fcbecdce4585892c580a2805aaee86",
+      "changes": "Same-origin /assets image root; effective OS theme lookup; additive Leadership destination search entry. Existing artwork, destinations and interactions unchanged. Final newline normalised."
+    },
+    {
+      "path": "assets/academy-navigation-v11.js",
+      "source": "academy-www/assets/academy-navigation-v11.js",
+      "upstream_sha256": "144ac5942a8043f17d32dd7ff56966fa68dc2e347b9ac01ccdb90d9174c49e01",
+      "vendored_sha256": "2cf71ad446502efd1cab6beb410e7a945f019bda7236aaea0bb035c0cb3ab834",
+      "changes": "Runtime/CSS asset roots use same-origin /assets, with one fresh tagged script retry at the local unversioned asset URL. Leadership domain and local previews use Leadership section identity. aria-current uses exact normalised host/path matching while group selection keeps prefixes. Chrome observer remains active across persisted pagehide/BFCache. Existing nine groups and destinations unchanged. Final newline normalised."
+    },
+    {
+      "path": "assets/academy-brand-theme.css",
+      "source": "academy-www/assets/academy-brand-theme.css",
+      "upstream_sha256": "96d0608183d9b9624bb320d93ec194860cad62666cec6035f0573fce39ca7dc5",
+      "vendored_sha256": "9b7f057703fa01b06d306c460ea774aeadef4012436e7808219c4800fe3ce7c7",
+      "changes": "Removed two remote Google Fonts imports; documented system font fallback remains. All theme declarations unchanged."
+    },
+    {
+      "path": "assets/skunkworks-footer.js",
+      "source": "academy-www/assets/skunkworks-footer.js",
+      "upstream_sha256": "873e4048878ee71b21479ca2abf57d8d9f5ad7d7a312d9183ec0352a83f89cd0",
+      "vendored_sha256": "549b82cf3c759faa2af2b9f3b8f270bd4dfa8f74f1a24a36b30011531e158e30",
+      "changes": "System mode removes data-theme while retaining preference/event contract; decorative external-link Unicode arrow replaced with SVG, with unchanged link labels and new-tab announcements. Final newline normalised."
+    },
+    {
+      "path": "assets/academy-navigation.json",
+      "source": "academy-www/assets/academy-navigation-v11.js#GLOBAL_NAV_GROUPS",
+      "changes": "Exact serialised native group data for static no-JavaScript disclosure rendering. No destination/title edits.",
+      "vendored_sha256": "36b95c2004f11dfc259d7ff4fd7319a3ab75aa15bdc7ff04e5a42fe546bcf029"
+    },
+    {
+      "path": "assets/academy-theme-init.js",
+      "source": "Leadership integration adapter",
+      "vendored_sha256": "1cf734f4d18135417791e55a60aff80775b806ae64f76a0dc7cc96a28cc77063",
+      "changes": "New local adapter: explicit preference initialisation and pinned shell dark roles under system media query."
+    },
+    {
+      "path": "assets/academy-theme-system.css",
+      "source": "Leadership integration adapter",
+      "vendored_sha256": "ffe3f6cbe68c66a1c0208561340b95dab4b7f5e226166a82df15fa5ec042fac8",
+      "changes": "System dark shell roles override legacy footer importance; unfocused skip link clipped while remaining keyboard focusable."
+    }
+  ]
+}

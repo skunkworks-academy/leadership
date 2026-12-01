@@ -1,0 +1,170 @@
+{
+  "version": "0.1.0",
+  "contentStatus": "pilot-preview",
+  "reviewedOn": "2026-12-01",
+  "canonicalOrigin": "https://leadership.skunkworksacademy.com",
+  "programmes": [
+    {
+      "id": "SWL-AI-101",
+      "title": "AI for Business Leaders",
+      "slug": "ai-for-business-leaders",
+      "route": "/programmes/ai-for-business-leaders/",
+      "status": "pilot-preview",
+      "modules": [
+        {
+          "title": "Choose a valuable business problem",
+          "route": "/programmes/ai-for-business-leaders/module-01-choose-a-valuable-problem/"
+        },
+        {
+          "title": "Test quality, cost and value",
+          "route": "/programmes/ai-for-business-leaders/module-02-test-quality-and-value/"
+        },
+        {
+          "title": "Lead a controlled pilot",
+          "route": "/programmes/ai-for-business-leaders/module-03-lead-a-controlled-pilot/"
+        }
+      ],
+      "enquiryRoute": "/enquire/?programme=SWL-AI-101"
+    },
+    {
+      "id": "SWL-AIG-201",
+      "title": "AI Governance and Responsible AI",
+      "slug": "ai-governance",
+      "route": "/programmes/ai-governance/",
+      "status": "pilot-preview",
+      "modules": [
+        {
+          "title": "Assign AI accountability",
+          "route": "/programmes/ai-governance/module-01-assign-ai-accountability/"
+        },
+        {
+          "title": "Evaluate harms and controls",
+          "route": "/programmes/ai-governance/module-02-evaluate-harm-and-controls/"
+        },
+        {
+          "title": "Monitor, respond and reassess",
+          "route": "/programmes/ai-governance/module-03-monitor-and-respond/"
+        }
+      ],
+      "enquiryRoute": "/enquire/?programme=SWL-AIG-201"
+    },
+    {
+      "id": "SWL-M365-101",
+      "title": "Microsoft Copilot for Leadership",
+      "slug": "copilot-for-leadership",
+      "route": "/programmes/copilot-for-leadership/",
+      "status": "pilot-preview",
+      "modules": [
+        {
+          "title": "Establish a safe leadership workspace",
+          "route": "/programmes/copilot-for-leadership/module-01-establish-a-safe-workspace/"
+        },
+        {
+          "title": "Create and verify a decision brief",
+          "route": "/programmes/copilot-for-leadership/module-02-create-and-verify-a-decision-brief/"
+        },
+        {
+          "title": "Build team adoption and review",
+          "route": "/programmes/copilot-for-leadership/module-03-build-team-adoption-and-review/"
+        }
+      ],
+      "enquiryRoute": "/enquire/?programme=SWL-M365-101"
+    },
+    {
+      "id": "SWL-DTL-201",
+      "title": "Digital Transformation Leadership",
+      "slug": "digital-transformation",
+      "route": "/programmes/digital-transformation/",
+      "status": "pilot-preview",
+      "modules": [
+        {
+          "title": "Define the business outcome",
+          "route": "/programmes/digital-transformation/module-01-define-the-business-outcome/"
+        },
+        {
+          "title": "Design the operating change",
+          "route": "/programmes/digital-transformation/module-02-design-the-operating-change/"
+        },
+        {
+          "title": "Measure benefits and adapt",
+          "route": "/programmes/digital-transformation/module-03-measure-benefits-and-adapt/"
+        }
+      ],
+      "enquiryRoute": "/enquire/?programme=SWL-DTL-201"
+    }
+  ],
+  "routes": [
+    {
+      "path": "/",
+      "title": "Leadership & Executive Academy"
+    },
+    {
+      "path": "/programmes/ai-for-business-leaders/",
+      "title": "AI for Business Leaders"
+    },
+    {
+      "path": "/programmes/ai-for-business-leaders/module-01-choose-a-valuable-problem/",
+      "title": "Choose a valuable business problem — AI for Business Leaders"
+    },
+    {
+      "path": "/programmes/ai-for-business-leaders/module-02-test-quality-and-value/",
+      "title": "Test quality, cost and value — AI for Business Leaders"
+    },
+    {
+      "path": "/programmes/ai-for-business-leaders/module-03-lead-a-controlled-pilot/",
+      "title": "Lead a controlled pilot — AI for Business Leaders"
+    },
+    {
+      "path": "/programmes/ai-governance/",
+      "title": "AI Governance and Responsible AI"
+    },
+    {
+      "path": "/programmes/ai-governance/module-01-assign-ai-accountability/",
+      "title": "Assign AI accountability — AI Governance and Responsible AI"
+    },
+    {
+      "path": "/programmes/ai-governance/module-02-evaluate-harm-and-controls/",
+      "title": "Evaluate harms and controls — AI Governance and Responsible AI"
+    },
+    {
+      "path": "/programmes/ai-governance/module-03-monitor-and-respond/",
+      "title": "Monitor, respond and reassess — AI Governance and Responsible AI"
+    },
+    {
+      "path": "/programmes/copilot-for-leadership/",
+      "title": "Microsoft Copilot for Leadership"
+    },
+    {
+      "path": "/programmes/copilot-for-leadership/module-01-establish-a-safe-workspace/",
+      "title": "Establish a safe leadership workspace — Microsoft Copilot for Leadership"
+    },
+    {
+      "path": "/programmes/copilot-for-leadership/module-02-create-and-verify-a-decision-brief/",
+      "title": "Create and verify a decision brief — Microsoft Copilot for Leadership"
+    },
+    {
+      "path": "/programmes/copilot-for-leadership/module-03-build-team-adoption-and-review/",
+      "title": "Build team adoption and review — Microsoft Copilot for Leadership"
+    },
+    {
+      "path": "/programmes/digital-transformation/",
+      "title": "Digital Transformation Leadership"
+    },
+    {
+      "path": "/programmes/digital-transformation/module-01-define-the-business-outcome/",
+      "title": "Define the business outcome — Digital Transformation Leadership"
+    },
+    {
+      "path": "/programmes/digital-transformation/module-02-design-the-operating-change/",
+      "title": "Design the operating change — Digital Transformation Leadership"
+    },
+    {
+      "path": "/programmes/digital-transformation/module-03-measure-benefits-and-adapt/",
+      "title": "Measure benefits and adapt — Digital Transformation Leadership"
+    },
+    {
+      "path": "/enquire/",
+      "title": "Plan your leadership programme"
+    }
+  ]
+}
