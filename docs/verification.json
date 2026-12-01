@@ -1,0 +1,113 @@
+{
+  "recordedAt": "2026-12-01T20:11:40.271Z",
+  "scope": "local public-preview build; production not deployed",
+  "browser": "Chromium 158.0.8127.0",
+  "contentTests": {
+    "passed": 11,
+    "total": 11
+  },
+  "generatedFilesVerified": 22,
+  "browserChecks": [
+    {
+      "name": "home 320px light (system)",
+      "status": "passed",
+      "milliseconds": 812
+    },
+    {
+      "name": "home 320px dark (system)",
+      "status": "passed",
+      "milliseconds": 523
+    },
+    {
+      "name": "home 390px light (explicit)",
+      "status": "passed",
+      "milliseconds": 795
+    },
+    {
+      "name": "home 390px dark (explicit)",
+      "status": "passed",
+      "milliseconds": 879
+    },
+    {
+      "name": "home 768px light (system)",
+      "status": "passed",
+      "milliseconds": 492
+    },
+    {
+      "name": "home 768px dark (system)",
+      "status": "passed",
+      "milliseconds": 441
+    },
+    {
+      "name": "home 1440px light (explicit)",
+      "status": "passed",
+      "milliseconds": 1029
+    },
+    {
+      "name": "home 1440px dark (explicit)",
+      "status": "passed",
+      "milliseconds": 1178
+    },
+    {
+      "name": "theme changes follow the OS until explicitly overridden",
+      "status": "passed",
+      "milliseconds": 594
+    },
+    {
+      "name": "skip link is clipped until keyboard focus and reaches the main content",
+      "status": "passed",
+      "milliseconds": 313
+    },
+    {
+      "name": "nine static Explore disclosures work with the keyboard",
+      "status": "passed",
+      "milliseconds": 2207
+    },
+    {
+      "name": "shared modal drawer scrolls, closes with Escape and returns focus",
+      "status": "passed",
+      "milliseconds": 567
+    },
+    {
+      "name": "programme search, focus-area filtering, empty state and reset",
+      "status": "passed",
+      "milliseconds": 614
+    },
+    {
+      "name": "programme and nested module routes open directly with working lesson navigation",
+      "status": "passed",
+      "milliseconds": 3475
+    },
+    {
+      "name": "formative practice handles no answer, reconsideration and strongest response",
+      "status": "passed",
+      "milliseconds": 999
+    },
+    {
+      "name": "enquiry validation, safe prefill and review-only draft preserve user control",
+      "status": "passed",
+      "milliseconds": 1532
+    },
+    {
+      "name": "public learning and native disclosures remain usable without JavaScript",
+      "status": "passed",
+      "milliseconds": 335
+    },
+    {
+      "name": "200% text resizing retains page reflow and visible focus",
+      "status": "passed",
+      "milliseconds": 428
+    }
+  ],
+  "accessibility": {
+    "scans": 9,
+    "violations": 0,
+    "incompleteRules": 1,
+    "note": "One incomplete colour-contrast rule in the intentionally scrolled drawer: 10 clipped/off-screen nodes and the short close symbol. Retained for human review; not suppressed."
+  },
+  "dependencyAudit": {
+    "command": "npm audit --audit-level=high",
+    "reportedVulnerabilities": 0
+  },
+  "production": "not deployed"
+}

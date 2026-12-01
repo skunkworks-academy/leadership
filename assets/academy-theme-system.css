@@ -1,0 +1,36 @@
+/* Adapter for the canonical shell when no explicit data-theme is selected.
+   Values reproduce the pinned shell's existing dark theme roles. */
+/* Keep the first keyboard stop focusable, but fully clip its unfocused paint.
+   This also prevents off-viewport fixed text appearing in full-page captures. */
+html body > .swa-skip-link:not(:focus) {
+  clip-path: inset(50%) !important;
+}
+@media (prefers-color-scheme: dark) {
+  html:not([data-theme]) .swa-global-nav.swa-global-nav {
+    --swa-bg: #111 !important; --swa-panel: #171717 !important;
+    --swa-panel-strong: #303030 !important; --swa-text: #f5f5f5 !important;
+    --swa-muted: #b8b8b8 !important; --swa-line: #454545 !important;
+    --swa-link: #f5f5f5 !important; --swa-accent: #f5f5f5 !important;
+    --swa-focus: #91caff !important;
+  }
+  html:not([data-theme]) .swa-global-nav.swa-global-nav .swa-global-nav__brand-logo.swa-logo-light {
+    display: none !important;
+  }
+  html:not([data-theme]) .swa-global-nav.swa-global-nav .swa-global-nav__brand-logo.swa-logo-dark {
+    display: block !important; width: 36px !important; height: 36px !important;
+  }
+  html:not([data-theme]) .swa-global-footer {
+    --swa-footer-bg: #000 !important; --swa-footer-text: #fff !important;
+    --swa-footer-muted: #d9d9d9 !important; --swa-footer-hover: #1a1a1a !important;
+    --swa-footer-line: rgba(255, 255, 255, .28) !important; --swa-footer-focus: #fff !important;
+    background: var(--swa-footer-bg) !important;
+    color: var(--swa-footer-text) !important;
+  }
+  html:not([data-theme]) .swa-global-footer__theme-menu {
+    background: #000 !important; color: #fff !important; border-color: #666 !important;
+  }
+  html:not([data-theme]) .swa-global-footer__theme-option:hover,
+  html:not([data-theme]) .swa-global-footer__theme-option[aria-pressed="true"] {
+    background: #1a1a1a !important;
+  }
+}
